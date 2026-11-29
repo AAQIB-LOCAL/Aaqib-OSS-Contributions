@@ -12,7 +12,7 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
   <tr>
     <td align="center"><strong>574</strong><br/>Merged upstream PRs</td>
     <td align="center"><strong>261</strong><br/>External repositories</td>
-    <td align="center"><strong>1106</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>1107</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -123,7 +123,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [aamirtechs/beforeyoupaste](https://github.com/aamirtechs/beforeyoupaste) | [#10](https://github.com/aamirtechs/beforeyoupaste/pull/10) | Add labelled date of birth detector | Merged |
 | [aamirtechs/beforeyoupaste](https://github.com/aamirtechs/beforeyoupaste) | [#11](https://github.com/aamirtechs/beforeyoupaste/pull/11) | fix(detectors): validate IBAN country lengths | Merged |
 | [aamirtechs/ratecon-reader](https://github.com/aamirtechs/ratecon-reader) | [#6](https://github.com/aamirtechs/ratecon-reader/pull/6) | feat: add strict completeness checks for #4 | Merged |
-
 | [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf) | [#445](https://github.com/abhi478jeetur-rgb/env-saaf/pull/445) | fix: treat whitespace-only env values as unset | Merged |
 | [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf) | [#503](https://github.com/abhi478jeetur-rgb/env-saaf/pull/503) | Fix protocol-aware URL examples | Merged |
 | [adarshrkumar/ViaBay](https://github.com/adarshrkumar/ViaBay) | [#89](https://github.com/adarshrkumar/ViaBay/pull/89) | test: add meaningful Playwright browser assertions (#87) | Merged |
@@ -768,7 +767,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | 3 |
 | [Yjnnev/Kat-Notes](https://github.com/Yjnnev/Kat-Notes) | 3 |
 | [yoavnir/specs2016](https://github.com/yoavnir/specs2016) | 3 |
-
 | [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf) | 2 |
 | [adarshrkumar/ViaBay](https://github.com/adarshrkumar/ViaBay) | 2 |
 | [adebayomoses/mcp-detector](https://github.com/adebayomoses/mcp-detector) | 2 |
@@ -827,7 +825,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [zovo-one/crx-permission-risk](https://github.com/zovo-one/crx-permission-risk) | 2 |
 | [aaliya1719/Odyssey](https://github.com/aaliya1719/Odyssey) | 1 |
 | [aamirtechs/ratecon-reader](https://github.com/aamirtechs/ratecon-reader) | 1 |
-
 | [Aepzie/cutline](https://github.com/Aepzie/cutline) | 1 |
 | [agevenkat/vagejs](https://github.com/agevenkat/vagejs) | 1 |
 | [AlphaIsYour/eno-qr-studio](https://github.com/AlphaIsYour/eno-qr-studio) | 1 |
@@ -979,7 +976,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1106 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1107 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

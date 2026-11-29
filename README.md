@@ -4,15 +4,14 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 **Highlights:** backend and API reliability · developer tooling · test quality · security · TypeScript/JavaScript · Java/JVM
 
-
 [Featured work](#selected-engineering-work) · [Full contribution ledger](#verified-upstream-oss-contributions) · [Engineering themes](#engineering-themes)
 
 ## Contribution Snapshot
 
 <table>
   <tr>
-    <td align="center"><strong>588</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>272</strong><br/>External repositories</td>
+    <td align="center"><strong>574</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>261</strong><br/>External repositories</td>
     <td align="center"><strong>1106</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
@@ -111,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 588 merged pull requests</summary>
+<summary>Browse all 574 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -124,20 +123,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [aamirtechs/beforeyoupaste](https://github.com/aamirtechs/beforeyoupaste) | [#10](https://github.com/aamirtechs/beforeyoupaste/pull/10) | Add labelled date of birth detector | Merged |
 | [aamirtechs/beforeyoupaste](https://github.com/aamirtechs/beforeyoupaste) | [#11](https://github.com/aamirtechs/beforeyoupaste/pull/11) | fix(detectors): validate IBAN country lengths | Merged |
 | [aamirtechs/ratecon-reader](https://github.com/aamirtechs/ratecon-reader) | [#6](https://github.com/aamirtechs/ratecon-reader/pull/6) | feat: add strict completeness checks for #4 | Merged |
-| [Aaqib-OSS/algo-solutions](https://github.com/Aaqib-OSS/algo-solutions) | [#1](https://github.com/Aaqib-OSS/algo-solutions/pull/1) | Add a script to generate the solutions index | Merged |
-| [Aaqib-OSS/api-contract-guardian](https://github.com/Aaqib-OSS/api-contract-guardian) | [#1](https://github.com/Aaqib-OSS/api-contract-guardian/pull/1) | docs: explain cross-file Express router composition | Merged |
-| [Aaqib-OSS/nimblebrain](https://github.com/Aaqib-OSS/nimblebrain) | [#1](https://github.com/Aaqib-OSS/nimblebrain/pull/1) | fix(web): make locked skill toggle announcements tier-aware | Merged |
-| [Aaqib-OSS/open-source-radar](https://github.com/Aaqib-OSS/open-source-radar) | [#1](https://github.com/Aaqib-OSS/open-source-radar/pull/1) | Add PowerShell to the language radar | Merged |
-| [Aaqib-OSS/open-source-radar](https://github.com/Aaqib-OSS/open-source-radar) | [#2](https://github.com/Aaqib-OSS/open-source-radar/pull/2) | Add PowerShell to the language radar | Merged |
-| [Aaqib-OSS/seed-scan](https://github.com/Aaqib-OSS/seed-scan) | [#1](https://github.com/Aaqib-OSS/seed-scan/pull/1) | fix(identify): validate public input types | Merged |
-| [Aaqib-OSS/seed-scan](https://github.com/Aaqib-OSS/seed-scan) | [#2](https://github.com/Aaqib-OSS/seed-scan/pull/2) | test: bound subprocess execution time | Merged |
-| [Aaqib-OSS/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices](https://github.com/Aaqib-OSS/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices) | [#1](https://github.com/Aaqib-OSS/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices/pull/1) | fix: parse structured Ollama anomaly scores | Merged |
-| [Aaqib-OSS/sotto](https://github.com/Aaqib-OSS/sotto) | [#2](https://github.com/Aaqib-OSS/sotto/pull/2) | tmp: merge #250 implementation | Merged |
-| [Aaqib-OSS/sotto](https://github.com/Aaqib-OSS/sotto) | [#6](https://github.com/Aaqib-OSS/sotto/pull/6) | Fix/250 env ls json | Merged |
-| [Aaqib-OSS/TalebElm](https://github.com/Aaqib-OSS/TalebElm) | [#1](https://github.com/Aaqib-OSS/TalebElm/pull/1) | test: cover resource filter parameter defaults and record behavior | Merged |
-| [Aaqib-OSS/vega](https://github.com/Aaqib-OSS/vega) | [#1](https://github.com/Aaqib-OSS/vega/pull/1) | Add M3U8 and JSON playlist import/export | Merged |
-| [Aaqib-OSS/workproof](https://github.com/Aaqib-OSS/workproof) | [#1](https://github.com/Aaqib-OSS/workproof/pull/1) | Add an offline workproof report viewer | Merged |
-| [Aaqib-OSS/worldforge](https://github.com/Aaqib-OSS/worldforge) | [#1](https://github.com/Aaqib-OSS/worldforge/pull/1) | Draft D&D 5e character sheet paper-inspired layout | Merged |
+
 | [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf) | [#445](https://github.com/abhi478jeetur-rgb/env-saaf/pull/445) | fix: treat whitespace-only env values as unset | Merged |
 | [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf) | [#503](https://github.com/abhi478jeetur-rgb/env-saaf/pull/503) | Fix protocol-aware URL examples | Merged |
 | [adarshrkumar/ViaBay](https://github.com/adarshrkumar/ViaBay) | [#89](https://github.com/adarshrkumar/ViaBay/pull/89) | test: add meaningful Playwright browser assertions (#87) | Merged |
@@ -709,7 +695,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 272 external repositories</summary>
+<summary>Browse merged PR counts across 261 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -782,9 +768,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | 3 |
 | [Yjnnev/Kat-Notes](https://github.com/Yjnnev/Kat-Notes) | 3 |
 | [yoavnir/specs2016](https://github.com/yoavnir/specs2016) | 3 |
-| [Aaqib-OSS/open-source-radar](https://github.com/Aaqib-OSS/open-source-radar) | 2 |
-| [Aaqib-OSS/seed-scan](https://github.com/Aaqib-OSS/seed-scan) | 2 |
-| [Aaqib-OSS/sotto](https://github.com/Aaqib-OSS/sotto) | 2 |
+
 | [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf) | 2 |
 | [adarshrkumar/ViaBay](https://github.com/adarshrkumar/ViaBay) | 2 |
 | [adebayomoses/mcp-detector](https://github.com/adebayomoses/mcp-detector) | 2 |
@@ -843,14 +827,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [zovo-one/crx-permission-risk](https://github.com/zovo-one/crx-permission-risk) | 2 |
 | [aaliya1719/Odyssey](https://github.com/aaliya1719/Odyssey) | 1 |
 | [aamirtechs/ratecon-reader](https://github.com/aamirtechs/ratecon-reader) | 1 |
-| [Aaqib-OSS/algo-solutions](https://github.com/Aaqib-OSS/algo-solutions) | 1 |
-| [Aaqib-OSS/api-contract-guardian](https://github.com/Aaqib-OSS/api-contract-guardian) | 1 |
-| [Aaqib-OSS/nimblebrain](https://github.com/Aaqib-OSS/nimblebrain) | 1 |
-| [Aaqib-OSS/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices](https://github.com/Aaqib-OSS/SentientGate--AI-Powered-Runtime-Security-for-Cloud-Native-Microservices) | 1 |
-| [Aaqib-OSS/TalebElm](https://github.com/Aaqib-OSS/TalebElm) | 1 |
-| [Aaqib-OSS/vega](https://github.com/Aaqib-OSS/vega) | 1 |
-| [Aaqib-OSS/workproof](https://github.com/Aaqib-OSS/workproof) | 1 |
-| [Aaqib-OSS/worldforge](https://github.com/Aaqib-OSS/worldforge) | 1 |
+
 | [Aepzie/cutline](https://github.com/Aepzie/cutline) | 1 |
 | [agevenkat/vagejs](https://github.com/agevenkat/vagejs) | 1 |
 | [AlphaIsYour/eno-qr-studio](https://github.com/AlphaIsYour/eno-qr-studio) | 1 |
@@ -985,7 +962,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **588** |
+| **Total** | **574** |
 
 </details>
 
@@ -1004,7 +981,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 
 The broader audit currently discovers **1106 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
-- **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. Update EXCLUDED_GITHUB_OWNERS in the workflow when needed.
+- **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.
 - **Historical retention:** `data/contributions.json` is the durable contribution ledger. Previously recorded merged PRs remain included if an upstream repository is deleted, made private, or disappears from GitHub Search.
 - **Stable identity:** Contributions are deduplicated by immutable GitHub repository ID and PR number, with the global PR ID as a fallback. Repository names are display metadata and may change after a rename or transfer.
@@ -1028,7 +1005,6 @@ The workflows:
 5. commit README and ledger changes to `main` only when content changes.
 
 The scheduled audit still performs the existing complete Search API reconciliation. Incremental discovery is intentionally not enabled until it has its own durable checkpoint, overlap window, and failure-safe reconciliation tests.
-
 
 ## Contribution Counting Rules
 

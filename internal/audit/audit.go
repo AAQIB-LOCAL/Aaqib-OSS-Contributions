@@ -11,7 +11,7 @@ import (
 	"strings"
 )
 
-const defaultExcludedOwners = "Aaqibhafeezkhan,AAQIB-LOCAL,AIOps-Capabilities-Hub,buildtheportfolio,stillbrainstorming,hafeez-dev-labs"
+const defaultExcludedOwners = "Aaqibhafeezkhan,AAQIB-LOCAL,Aaqib-OSS,AIOps-Capabilities-Hub,buildtheportfolio,stillbrainstorming,hafeez-dev-labs"
 
 type Config struct {
 	Client         *GitHubClient
@@ -108,6 +108,9 @@ func Run(ctx context.Context, config Config) error {
 
 	resolvedHistorical := make([]ContributionRecord, 0, len(storedLedger.Contributions))
 	for _, record := range storedLedger.Contributions {
+		if isExcludedOwner(record.Repository, config.ExcludedOwners) {
+			continue
+		}
 		resolved := repositoryMetadata[NormalizeRepositoryName(record.Repository)]
 		updated := record
 		updated.LastSeenInSearch = false
@@ -119,6 +122,9 @@ func Run(ctx context.Context, config Config) error {
 			updated.RepositoryID = &id
 		} else if updated.RepositoryID == nil {
 			updated.RepositoryID = nil
+		}
+		if isExcludedOwner(updated.Repository, config.ExcludedOwners) {
+			continue
 		}
 		resolvedHistorical = append(resolvedHistorical, updated)
 	}

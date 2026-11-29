@@ -22,7 +22,7 @@ func TestRunPreservesCuratedDescriptionAndHighWatermark(t *testing.T) {
 				http.Error(w, "missing auth", http.StatusUnauthorized)
 				return
 			}
-			_, _ = w.Write([]byte(`{"total_count":1,"incomplete_results":false,"items":[{"id":900,"node_id":"PR_node","number":4,"title":"New raw title","repository_url":"https://api.github.com/repos/external/repo","pull_request":{"merged_at":"2026-01-01T00:00:00Z"}}]}`))
+			_, _ = w.Write([]byte(`{"total_count":2,"incomplete_results":false,"items":[{"id":900,"node_id":"PR_node","number":4,"title":"New raw title","repository_url":"https://api.github.com/repos/external/repo","pull_request":{"merged_at":"2026-01-01T00:00:00Z"}},{"id":901,"node_id":"PR_owned_fork","number":1,"title":"Owned fork change","repository_url":"https://api.github.com/repos/Aaqib-OSS/seed-scan","pull_request":{"merged_at":"2026-01-02T00:00:00Z"}}]}`))
 		case r.URL.Path == "/repos/external/repo":
 			_, _ = w.Write([]byte(`{"id":99,"full_name":"external/repo"}`))
 		default:
@@ -65,6 +65,9 @@ The broader audit currently discovers **20 authored GitHub pull requests** for t
 		Contributions: []ContributionRecord{{
 			Repository: "old/repo", Number: 1, Description: "Historical contribution", FirstRecordedIn: "seed", LastSeenInSearch: true,
 			RepositoryID: stringPointer("11"), PullRequestID: stringPointer("110"), PullRequestNodeID: stringPointer("PR_old"),
+		}, {
+			Repository: "Aaqib-OSS/seed-scan", Number: 1, Description: "Owned fork work", FirstRecordedIn: "seed",
+			RepositoryID: stringPointer("12"), PullRequestID: stringPointer("120"), PullRequestNodeID: stringPointer("PR_owned_fork"),
 		}},
 		IdentityStrategy: IdentityStrategy,
 	}
@@ -84,7 +87,7 @@ The broader audit currently discovers **20 authored GitHub pull requests** for t
 	client.Logger = log.New(os.Stderr, "test: ", 0)
 	if err := Run(context.Background(), Config{
 		Client: client, Author: "Aaqibhafeezkhan", ReadmePath: readmePath, LedgerPath: ledgerPath,
-		ExcludedOwners: ParseExcludedOwners("internal"), Logger: log.New(os.Stdout, "", 0),
+		ExcludedOwners: ParseExcludedOwners("internal,Aaqib-OSS"), Logger: log.New(os.Stdout, "", 0),
 	}); err != nil {
 		t.Fatal(err)
 	}
@@ -113,8 +116,14 @@ The broader audit currently discovers **20 authored GitHub pull requests** for t
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !strings.Contains(string(updatedReadme), "Historical contribution") || !strings.Contains(string(updatedReadme), "Curated description") || !strings.Contains(string(updatedReadme), "**20 authored GitHub pull requests**") {
+	if !strings.Contains(string(updatedReadme), "Historical contribution") || !strings.Contains(string(updatedReadme), "Curated description") || !strings.Contains(string(updatedReadme), "**20 authored GitHub pull requests**") || strings.Contains(string(updatedReadme), "Aaqib-OSS/") {
 		t.Fatalf("generated README is missing expected retained content:\n%s", updatedReadme)
+	}
+}
+
+func TestDefaultExcludedOwnersIncludesAaqibOSS(t *testing.T) {
+	if !isExcludedOwner("Aaqib-OSS/seed-scan", ParseExcludedOwners("")) {
+		t.Fatal("Aaqib-OSS personal fork namespace must be excluded by default")
 	}
 }
 

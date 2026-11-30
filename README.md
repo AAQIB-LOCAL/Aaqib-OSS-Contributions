@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>574</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>261</strong><br/>External repositories</td>
-    <td align="center"><strong>1107</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>577</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>264</strong><br/>External repositories</td>
+    <td align="center"><strong>1108</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 574 merged pull requests</summary>
+<summary>Browse all 577 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -504,7 +504,9 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Mr-Dark-debug/Moonfold](https://github.com/Mr-Dark-debug/Moonfold) | [#17](https://github.com/Mr-Dark-debug/Moonfold/pull/17) | Map OpenCode usage-limit errors to handoff | Merged |
 | [mrsarthi/Chorrent](https://github.com/mrsarthi/Chorrent) | [#9](https://github.com/mrsarthi/Chorrent/pull/9) | feat: add shell completion generation | Merged |
 | [mrsarthi/Chorrent](https://github.com/mrsarthi/Chorrent) | [#10](https://github.com/mrsarthi/Chorrent/pull/10) | Add machine-readable JSON CLI output | Merged |
+| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | [#736](https://github.com/MustacheCase/zanadir/pull/736) | feat: recognise Import Linter as a Python linter | Merged |
 | [Muvon/octoweb](https://github.com/Muvon/octoweb) | [#25](https://github.com/Muvon/octoweb/pull/25) | Fix host:port address bar navigation | Merged |
+| [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) | [#757](https://github.com/Nauro-AI/nauro/pull/757) | fix(cli): validate --add-repo paths before initialization | Merged |
 | [necoz-oss/is-kit](https://github.com/necoz-oss/is-kit) | [#385](https://github.com/necoz-oss/is-kit/pull/385) | test: verify oneOf evaluation order and short-circuiting | Merged |
 | [netweir/netweir](https://github.com/netweir/netweir) | [#163](https://github.com/netweir/netweir/pull/163) | fix(records): limit row selectors to read rows | Merged |
 | [ngpdf/ngpdf](https://github.com/ngpdf/ngpdf) | [#111](https://github.com/ngpdf/ngpdf/pull/111) | feat(core): complete document metadata | Merged |
@@ -515,6 +517,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) | [#771](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/771) | feat: add effective-dated TDS/TCS foundation | Merged |
 | [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) | [#954](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/954) | ci: add nightly Playwright end-to-end workflow | Merged |
 | [NimbleBrainInc/nimblebrain](https://github.com/NimbleBrainInc/nimblebrain) | [#2223](https://github.com/NimbleBrainInc/nimblebrain/pull/2223) | fix(web): make locked skill toggle announcements tier-aware | Merged |
+| [nishal21/NekoDroid](https://github.com/nishal21/NekoDroid) | [#7](https://github.com/nishal21/NekoDroid/pull/7) | test: cover APK package-name helpers | Merged |
 | [nitturkaryash/open-bpo](https://github.com/nitturkaryash/open-bpo) | [#14](https://github.com/nitturkaryash/open-bpo/pull/14) | feat(console): show session elapsed duration | Merged |
 | [nitturkaryash/open-bpo](https://github.com/nitturkaryash/open-bpo) | [#18](https://github.com/nitturkaryash/open-bpo/pull/18) | Validate recipe IDs in demo call requests | Merged |
 | [nitturkaryash/open-bpo](https://github.com/nitturkaryash/open-bpo) | [#19](https://github.com/nitturkaryash/open-bpo/pull/19) | Improve demo shutdown logging | Merged |
@@ -694,7 +697,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 261 external repositories</summary>
+<summary>Browse merged PR counts across 264 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -908,12 +911,15 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [midtownrobotics/Gearbox](https://github.com/midtownrobotics/Gearbox) | 1 |
 | [modrollstudio/Modroll-Studio-Website](https://github.com/modrollstudio/Modroll-Studio-Website) | 1 |
 | [Mr-Dark-debug/Moonfold](https://github.com/Mr-Dark-debug/Moonfold) | 1 |
+| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 1 |
 | [Muvon/octoweb](https://github.com/Muvon/octoweb) | 1 |
+| [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) | 1 |
 | [necoz-oss/is-kit](https://github.com/necoz-oss/is-kit) | 1 |
 | [netweir/netweir](https://github.com/netweir/netweir) | 1 |
 | [ngpdf/ngpdf](https://github.com/ngpdf/ngpdf) | 1 |
 | [nicanor-korir/kenya-regions](https://github.com/nicanor-korir/kenya-regions) | 1 |
 | [NimbleBrainInc/nimblebrain](https://github.com/NimbleBrainInc/nimblebrain) | 1 |
+| [nishal21/NekoDroid](https://github.com/nishal21/NekoDroid) | 1 |
 | [noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks) | 1 |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 |
 | [Open-Glassbeetle/glassbeetle](https://github.com/Open-Glassbeetle/glassbeetle) | 1 |
@@ -959,7 +965,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **574** |
+| **Total** | **577** |
 
 </details>
 
@@ -976,7 +982,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1107 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1108 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

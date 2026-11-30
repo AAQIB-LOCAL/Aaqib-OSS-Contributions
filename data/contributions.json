@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-  "authoredPullRequestHighWatermark": 1107,
+  "authoredPullRequestHighWatermark": 1108,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1107,
+  "lastObservedPublicAuthoredPullRequestCount": 1108,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -3906,6 +3906,16 @@
       "pullRequestNodeId": "PR_kwDOURXhy88AAAABMDRz2w"
     },
     {
+      "repository": "MustacheCase/zanadir",
+      "number": 736,
+      "description": "feat: recognise Import Linter as a Python linter",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "933240641",
+      "pullRequestId": "6619903114",
+      "pullRequestNodeId": "PR_kwDON6AfQc8AAAABSBVEcQ"
+    },
+    {
       "repository": "Muvon/octoweb",
       "number": 25,
       "description": "Fix host:port address bar navigation",
@@ -3914,6 +3924,16 @@
       "repositoryId": "1182719745",
       "pullRequestId": "5964627707",
       "pullRequestNodeId": "PR_kwDORn7fAc8AAAABJ1gy2Q"
+    },
+    {
+      "repository": "Nauro-AI/nauro",
+      "number": 757,
+      "description": "fix(cli): validate --add-repo paths before initialization",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1203130197",
+      "pullRequestId": "6618327775",
+      "pullRequestNodeId": "PR_kwDOR7ZPVc8AAAABSAFXYA"
     },
     {
       "repository": "necoz-oss/is-kit",
@@ -4014,6 +4034,16 @@
       "repositoryId": "1191106689",
       "pullRequestId": "6573149910",
       "pullRequestNodeId": "PR_kwDORv7Ygc8AAAABRbsW8g"
+    },
+    {
+      "repository": "nishal21/NekoDroid",
+      "number": 7,
+      "description": "test: cover APK package-name helpers",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1171240426",
+      "pullRequestId": "5997683280",
+      "pullRequestNodeId": "PR_kwDORc-16s8AAAABKP2IJw"
     },
     {
       "repository": "nitturkaryash/open-bpo",

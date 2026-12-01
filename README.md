@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>577</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>264</strong><br/>External repositories</td>
-    <td align="center"><strong>1108</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>580</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>266</strong><br/>External repositories</td>
+    <td align="center"><strong>1109</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 577 merged pull requests</summary>
+<summary>Browse all 580 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -252,6 +252,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [cellrishi-code/claude-skills-atlas](https://github.com/cellrishi-code/claude-skills-atlas) | [#211](https://github.com/cellrishi-code/claude-skills-atlas/pull/211) | Add static smoke tests for documented examples | Merged |
 | [cellrishi-code/claude-skills-atlas](https://github.com/cellrishi-code/claude-skills-atlas) | [#212](https://github.com/cellrishi-code/claude-skills-atlas/pull/212) | docs: add resource category READMEs | Merged |
 | [chaoss/CollectOSS](https://github.com/chaoss/CollectOSS) | [#545](https://github.com/chaoss/CollectOSS/pull/545) | docs: fix sample database compose formatting | Merged |
+| [chaoss/CollectOSS](https://github.com/chaoss/CollectOSS) | [#579](https://github.com/chaoss/CollectOSS/pull/579) | Add CI checks for database migrations | Merged |
 | [chipfighter/context-attachment-manager](https://github.com/chipfighter/context-attachment-manager) | [#17](https://github.com/chipfighter/context-attachment-manager/pull/17) | Add custom endpoint troubleshooting checklist | Merged |
 | [chocolatey-community/chocolatey-packages](https://github.com/chocolatey-community/chocolatey-packages) | [#2860](https://github.com/chocolatey-community/chocolatey-packages/pull/2860) | (nircmd) Document antivirus false-positive detections | Merged |
 | [codekongdev/plz](https://github.com/codekongdev/plz) | [#43](https://github.com/codekongdev/plz/pull/43) | docs(plz-3d-explain): distinguish key reads from exfiltration | Merged |
@@ -506,6 +507,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [mrsarthi/Chorrent](https://github.com/mrsarthi/Chorrent) | [#10](https://github.com/mrsarthi/Chorrent/pull/10) | Add machine-readable JSON CLI output | Merged |
 | [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | [#736](https://github.com/MustacheCase/zanadir/pull/736) | feat: recognise Import Linter as a Python linter | Merged |
 | [Muvon/octoweb](https://github.com/Muvon/octoweb) | [#25](https://github.com/Muvon/octoweb/pull/25) | Fix host:port address bar navigation | Merged |
+| [nahaktarun/godevtool](https://github.com/nahaktarun/godevtool) | [#59](https://github.com/nahaktarun/godevtool/pull/59) | feat: expose godevtool version in dashboard and exports | Merged |
 | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) | [#757](https://github.com/Nauro-AI/nauro/pull/757) | fix(cli): validate --add-repo paths before initialization | Merged |
 | [necoz-oss/is-kit](https://github.com/necoz-oss/is-kit) | [#385](https://github.com/necoz-oss/is-kit/pull/385) | test: verify oneOf evaluation order and short-circuiting | Merged |
 | [netweir/netweir](https://github.com/netweir/netweir) | [#163](https://github.com/netweir/netweir/pull/163) | fix(records): limit row selectors to read rows | Merged |
@@ -524,6 +526,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [nooriegarg/ContribIQ](https://github.com/nooriegarg/ContribIQ) | [#59](https://github.com/nooriegarg/ContribIQ/pull/59) | fix: Handle unavailable password reset requests correctly | Merged |
 | [nooriegarg/ContribIQ](https://github.com/nooriegarg/ContribIQ) | [#81](https://github.com/nooriegarg/ContribIQ/pull/81) | fix: handle inaccessible GitHub repositories gracefully | Merged |
 | [noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks) | [#389](https://github.com/noruzzamans/gslider-blocks/pull/389) | fix(mcp): stop fabricating media attachment IDs | Merged |
+| [nrzz/claude-code-notify](https://github.com/nrzz/claude-code-notify) | [#4](https://github.com/nrzz/claude-code-notify/pull/4) | Add Pushover notification channel | Merged |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | [#14](https://github.com/nrzz/claude-cost-guard/pull/14) | feat: add budget check command | Merged |
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | [#4](https://github.com/oasamz09-ctrl/standup-digest/pull/4) | Add ready-made question templates | Merged |
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | [#6](https://github.com/oasamz09-ctrl/standup-digest/pull/6) | docs: clarify Google Forms quick start | Merged |
@@ -697,7 +700,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 264 external repositories</summary>
+<summary>Browse merged PR counts across 266 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -782,6 +785,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [BitanSarkar/coalesce-java](https://github.com/BitanSarkar/coalesce-java) | 2 |
 | [btclib-org/seed-scan](https://github.com/btclib-org/seed-scan) | 2 |
 | [Bubblegunn/surviving-lines](https://github.com/Bubblegunn/surviving-lines) | 2 |
+| [chaoss/CollectOSS](https://github.com/chaoss/CollectOSS) | 2 |
 | [codekongdev/plz](https://github.com/codekongdev/plz) | 2 |
 | [crbtgab/housing-records](https://github.com/crbtgab/housing-records) | 2 |
 | [cubrid-lab/cubrid-mcp-server](https://github.com/cubrid-lab/cubrid-mcp-server) | 2 |
@@ -850,7 +854,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [boromat/polanon](https://github.com/boromat/polanon) | 1 |
 | [brokspace/brok](https://github.com/brokspace/brok) | 1 |
 | [btclib-org/btclib-wallet](https://github.com/btclib-org/btclib-wallet) | 1 |
-| [chaoss/CollectOSS](https://github.com/chaoss/CollectOSS) | 1 |
 | [chipfighter/context-attachment-manager](https://github.com/chipfighter/context-attachment-manager) | 1 |
 | [chocolatey-community/chocolatey-packages](https://github.com/chocolatey-community/chocolatey-packages) | 1 |
 | [codercops/discord-bot](https://github.com/codercops/discord-bot) | 1 |
@@ -913,6 +916,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Mr-Dark-debug/Moonfold](https://github.com/Mr-Dark-debug/Moonfold) | 1 |
 | [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 1 |
 | [Muvon/octoweb](https://github.com/Muvon/octoweb) | 1 |
+| [nahaktarun/godevtool](https://github.com/nahaktarun/godevtool) | 1 |
 | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) | 1 |
 | [necoz-oss/is-kit](https://github.com/necoz-oss/is-kit) | 1 |
 | [netweir/netweir](https://github.com/netweir/netweir) | 1 |
@@ -921,6 +925,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [NimbleBrainInc/nimblebrain](https://github.com/NimbleBrainInc/nimblebrain) | 1 |
 | [nishal21/NekoDroid](https://github.com/nishal21/NekoDroid) | 1 |
 | [noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks) | 1 |
+| [nrzz/claude-code-notify](https://github.com/nrzz/claude-code-notify) | 1 |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 |
 | [Open-Glassbeetle/glassbeetle](https://github.com/Open-Glassbeetle/glassbeetle) | 1 |
 | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 1 |
@@ -965,7 +970,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **577** |
+| **Total** | **580** |
 
 </details>
 
@@ -982,7 +987,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1108 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1109 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

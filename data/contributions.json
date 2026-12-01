@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-  "authoredPullRequestHighWatermark": 1108,
+  "authoredPullRequestHighWatermark": 1109,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1108,
+  "lastObservedPublicAuthoredPullRequestCount": 1109,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -1384,6 +1384,16 @@
       "repositoryId": "1217315136",
       "pullRequestId": "5874464381",
       "pullRequestNodeId": "PR_kwDOSI7BQM8AAAABIuNprg"
+    },
+    {
+      "repository": "chaoss/CollectOSS",
+      "number": 579,
+      "description": "Add CI checks for database migrations",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1217315136",
+      "pullRequestId": "6489332285",
+      "pullRequestNodeId": "PR_kwDOSI7BQM8AAAABQYw2MA"
     },
     {
       "repository": "chipfighter/context-attachment-manager",
@@ -3926,6 +3936,16 @@
       "pullRequestNodeId": "PR_kwDORn7fAc8AAAABJ1gy2Q"
     },
     {
+      "repository": "nahaktarun/godevtool",
+      "number": 59,
+      "description": "feat: expose godevtool version in dashboard and exports",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1194675049",
+      "pullRequestId": "6596209415",
+      "pullRequestNodeId": "PR_kwDORzVLac8AAAABRuRrPA"
+    },
+    {
       "repository": "Nauro-AI/nauro",
       "number": 757,
       "description": "fix(cli): validate --add-repo paths before initialization",
@@ -4104,6 +4124,16 @@
       "repositoryId": "912611373",
       "pullRequestId": "5979811210",
       "pullRequestNodeId": "PR_kwDONmVYLc8AAAABKBpo6g"
+    },
+    {
+      "repository": "nrzz/claude-code-notify",
+      "number": 4,
+      "description": "Add Pushover notification channel",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1403669245",
+      "pullRequestId": "6483245210",
+      "pullRequestNodeId": "PR_kwDOU6pK_c8AAAABQT26aQ"
     },
     {
       "repository": "nrzz/claude-cost-guard",

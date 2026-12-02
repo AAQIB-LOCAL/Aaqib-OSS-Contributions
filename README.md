@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>580</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>266</strong><br/>External repositories</td>
-    <td align="center"><strong>1109</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>584</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>268</strong><br/>External repositories</td>
+    <td align="center"><strong>1115</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 580 merged pull requests</summary>
+<summary>Browse all 584 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -189,6 +189,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [basitalisandhu/agent-config-audit](https://github.com/basitalisandhu/agent-config-audit) | [#23](https://github.com/basitalisandhu/agent-config-audit/pull/23) | docs: add false-positive issue form | Merged |
 | [basitalisandhu/agent-config-audit](https://github.com/basitalisandhu/agent-config-audit) | [#25](https://github.com/basitalisandhu/agent-config-audit/pull/25) | feat: add baseline mode for existing findings | Merged |
 | [bhargavchintam/llm-inference](https://github.com/bhargavchintam/llm-inference) | [#6](https://github.com/bhargavchintam/llm-inference/pull/6) | Serving/issue 2 chunked prefill | Merged |
+| [bhargavchintam/llm-inference](https://github.com/bhargavchintam/llm-inference) | [#7](https://github.com/bhargavchintam/llm-inference/pull/7) | feat: implement multi-head latent attention | Merged |
 | [BinaryBaconLabs/todo-app](https://github.com/BinaryBaconLabs/todo-app) | [#8](https://github.com/BinaryBaconLabs/todo-app/pull/8) | feat: add persistent dark mode toggle (#7) | Merged |
 | [BinaryBaconLabs/todo-app](https://github.com/BinaryBaconLabs/todo-app) | [#10](https://github.com/BinaryBaconLabs/todo-app/pull/10) | Feat/issue 9 todo filters | Merged |
 | [BinaryBaconLabs/todo-app](https://github.com/BinaryBaconLabs/todo-app) | [#31](https://github.com/BinaryBaconLabs/todo-app/pull/31) | Add text search for todos | Merged |
@@ -219,6 +220,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [blixvip/NullMotion](https://github.com/blixvip/NullMotion) | [#79](https://github.com/blixvip/NullMotion/pull/79) | Stream MP4 exports directly to disk | Merged |
 | [blixvip/stick](https://github.com/blixvip/stick) | [#18](https://github.com/blixvip/stick/pull/18) | Fix safeName output validation | Merged |
 | [blixvip/thumbnail-studio](https://github.com/blixvip/thumbnail-studio) | [#19](https://github.com/blixvip/thumbnail-studio/pull/19) | fix(desktop): preserve keyboard focus when toggling favorites | Merged |
+| [blorpleapp/blorple](https://github.com/blorpleapp/blorple) | [#392](https://github.com/blorpleapp/blorple/pull/392) | feat: localize skill details screen | Merged |
 | [bolubo/checkpoint-governor](https://github.com/bolubo/checkpoint-governor) | [#86](https://github.com/bolubo/checkpoint-governor/pull/86) | fix(cdp): remove duplicate TargetLock definition | Merged |
 | [bolubo/checkpoint-governor](https://github.com/bolubo/checkpoint-governor) | [#227](https://github.com/bolubo/checkpoint-governor/pull/227) | feat(waste): support explicit Megatron save intervals | Merged |
 | [bolubo/checkpoint-governor](https://github.com/bolubo/checkpoint-governor) | [#229](https://github.com/bolubo/checkpoint-governor/pull/229) | test(python): measure step glue overhead at 100k steps | Merged |
@@ -502,6 +504,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | [#231](https://github.com/moizycodes/moizy-open-source-issues/pull/231) | feat: add unsaved changes guard | Merged |
 | [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | [#236](https://github.com/moizycodes/moizy-open-source-issues/pull/236) | feat: add form submission state manager | Merged |
 | [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | [#237](https://github.com/moizycodes/moizy-open-source-issues/pull/237) | feat: add API date-time format validator | Merged |
+| [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | [#244](https://github.com/moizycodes/moizy-open-source-issues/pull/244) | Add trusted redirect URL validation | Merged |
 | [Mr-Dark-debug/Moonfold](https://github.com/Mr-Dark-debug/Moonfold) | [#17](https://github.com/Mr-Dark-debug/Moonfold/pull/17) | Map OpenCode usage-limit errors to handoff | Merged |
 | [mrsarthi/Chorrent](https://github.com/mrsarthi/Chorrent) | [#9](https://github.com/mrsarthi/Chorrent/pull/9) | feat: add shell completion generation | Merged |
 | [mrsarthi/Chorrent](https://github.com/mrsarthi/Chorrent) | [#10](https://github.com/mrsarthi/Chorrent/pull/10) | Add machine-readable JSON CLI output | Merged |
@@ -555,7 +558,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [perfectmodelslab/ComfyUI-PerfectLab](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) | [#5](https://github.com/perfectmodelslab/ComfyUI-PerfectLab/pull/5) | feat: add fashion decade wildcard pack | Merged |
 | [petertzy/deeplocal-chat-adapter](https://github.com/petertzy/deeplocal-chat-adapter) | [#88](https://github.com/petertzy/deeplocal-chat-adapter/pull/88) | feat: discover project verification commands | Merged |
 | [petertzy/markdown-reader](https://github.com/petertzy/markdown-reader) | [#463](https://github.com/petertzy/markdown-reader/pull/463) | docs: refresh README and organize user documentation | Merged |
-| [PocketLLM/pocketllm-lite](https://github.com/PocketLLM/pocketllm-lite) | [#392](https://github.com/PocketLLM/pocketllm-lite/pull/392) | feat: localize skill details screen | Merged |
+| [PINNeAPPle-Labs/PINNeAPPle](https://github.com/PINNeAPPle-Labs/PINNeAPPle) | [#2328](https://github.com/PINNeAPPle-Labs/PINNeAPPle/pull/2328) | fix(analysis): add boundary observation operator | Merged |
 | [Prabodh-dev/fairly](https://github.com/Prabodh-dev/fairly) | [#23](https://github.com/Prabodh-dev/fairly/pull/23) | Add seeded hot-key benchmark distributions | Merged |
 | [Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE) | [#216](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/216) | feat(ai-voice-studio): show active voice sample playback | Merged |
 | [Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE) | [#217](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/217) | feat(luxury-realms): add curated luxury amenity badges | Merged |
@@ -611,6 +614,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#8](https://github.com/skdas20/SkeoTrace/pull/8) | Add Hindi translations to public trace page | Merged |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | [#48](https://github.com/SpiliosDimakopoulos/fintwin/pull/48) | Document public export and universe functions | Merged |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | [#49](https://github.com/SpiliosDimakopoulos/fintwin/pull/49) | Fix accessible names for scenario and forecast charts | Merged |
+| [stlynnxx/EclecticElectronics](https://github.com/stlynnxx/EclecticElectronics) | [#26](https://github.com/stlynnxx/EclecticElectronics/pull/26) | Validate uploaded quote images | Merged |
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | [#16](https://github.com/stlynnxx/PartsandStock/pull/16) | Improve JSON file formatting with trailing newline | Merged |
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | [#42](https://github.com/stlynnxx/PartsandStock/pull/42) | Add tested inventory operations and persistence safeguards | Merged |
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | [#43](https://github.com/stlynnxx/PartsandStock/pull/43) | Clean up CLI routing and unused imports | Merged |
@@ -700,7 +704,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 266 external repositories</summary>
+<summary>Browse merged PR counts across 268 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -715,6 +719,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Bubblegunn/ai-slop-linter](https://github.com/Bubblegunn/ai-slop-linter) | 7 |
 | [AnayDhawan/UCIP](https://github.com/AnayDhawan/UCIP) | 6 |
 | [Hosein-imani/hybrid-recommendation-system](https://github.com/Hosein-imani/hybrid-recommendation-system) | 6 |
+| [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | 6 |
 | [stlynnxx/Slippery-Penguin](https://github.com/stlynnxx/Slippery-Penguin) | 6 |
 | [adlerqa/wardeniq](https://github.com/adlerqa/wardeniq) | 5 |
 | [BinaryBaconLabs/todo-app](https://github.com/BinaryBaconLabs/todo-app) | 5 |
@@ -724,7 +729,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [eklavya2201/breakinggood](https://github.com/eklavya2201/breakinggood) | 5 |
 | [francordel/kdemos](https://github.com/francordel/kdemos) | 5 |
 | [komallsingh/api-contract-guardian](https://github.com/komallsingh/api-contract-guardian) | 5 |
-| [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | 5 |
 | [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) | 5 |
 | [Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE) | 5 |
 | [RizgarOzan/tmp-glyph-audit](https://github.com/RizgarOzan/tmp-glyph-audit) | 5 |
@@ -782,6 +786,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops) | 2 |
 | [arminazimi/evergreen](https://github.com/arminazimi/evergreen) | 2 |
 | [basitalisandhu/agent-config-audit](https://github.com/basitalisandhu/agent-config-audit) | 2 |
+| [bhargavchintam/llm-inference](https://github.com/bhargavchintam/llm-inference) | 2 |
 | [BitanSarkar/coalesce-java](https://github.com/BitanSarkar/coalesce-java) | 2 |
 | [btclib-org/seed-scan](https://github.com/btclib-org/seed-scan) | 2 |
 | [Bubblegunn/surviving-lines](https://github.com/Bubblegunn/surviving-lines) | 2 |
@@ -844,13 +849,13 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [AtiinLabs/Ito](https://github.com/AtiinLabs/Ito) | 1 |
 | [atomityhq/atomity-cms](https://github.com/atomityhq/atomity-cms) | 1 |
 | [BaryoDev/Vouch](https://github.com/BaryoDev/Vouch) | 1 |
-| [bhargavchintam/llm-inference](https://github.com/bhargavchintam/llm-inference) | 1 |
 | [blixvip/ai-broadcaster](https://github.com/blixvip/ai-broadcaster) | 1 |
 | [blixvip/GenMotion](https://github.com/blixvip/GenMotion) | 1 |
 | [blixvip/html-anime](https://github.com/blixvip/html-anime) | 1 |
 | [blixvip/MotionClone](https://github.com/blixvip/MotionClone) | 1 |
 | [blixvip/stick](https://github.com/blixvip/stick) | 1 |
 | [blixvip/thumbnail-studio](https://github.com/blixvip/thumbnail-studio) | 1 |
+| [blorpleapp/blorple](https://github.com/blorpleapp/blorple) | 1 |
 | [boromat/polanon](https://github.com/boromat/polanon) | 1 |
 | [brokspace/brok](https://github.com/brokspace/brok) | 1 |
 | [btclib-org/btclib-wallet](https://github.com/btclib-org/btclib-wallet) | 1 |
@@ -937,7 +942,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [perfectmodelslab/ComfyUI-PerfectLab](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) | 1 |
 | [petertzy/deeplocal-chat-adapter](https://github.com/petertzy/deeplocal-chat-adapter) | 1 |
 | [petertzy/markdown-reader](https://github.com/petertzy/markdown-reader) | 1 |
-| [PocketLLM/pocketllm-lite](https://github.com/PocketLLM/pocketllm-lite) | 1 |
+| [PINNeAPPle-Labs/PINNeAPPle](https://github.com/PINNeAPPle-Labs/PINNeAPPle) | 1 |
 | [Prabodh-dev/fairly](https://github.com/Prabodh-dev/fairly) | 1 |
 | [pug-sh/pug](https://github.com/pug-sh/pug) | 1 |
 | [rafaelsilvabr/pdfHandler](https://github.com/rafaelsilvabr/pdfHandler) | 1 |
@@ -951,6 +956,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [sdlc-pro/spring-lens](https://github.com/sdlc-pro/spring-lens) | 1 |
 | [semlith/semlith](https://github.com/semlith/semlith) | 1 |
 | [sid-lakhani/erml](https://github.com/sid-lakhani/erml) | 1 |
+| [stlynnxx/EclecticElectronics](https://github.com/stlynnxx/EclecticElectronics) | 1 |
 | [Tawjjeh/TalebElm](https://github.com/Tawjjeh/TalebElm) | 1 |
 | [terraplane-org/terraplane](https://github.com/terraplane-org/terraplane) | 1 |
 | [thiagomvas/haven](https://github.com/thiagomvas/haven) | 1 |
@@ -970,7 +976,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **580** |
+| **Total** | **584** |
 
 </details>
 
@@ -987,7 +993,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1109 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1115 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

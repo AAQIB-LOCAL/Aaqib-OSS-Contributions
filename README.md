@@ -10,7 +10,7 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>584</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>585</strong><br/>Merged upstream PRs</td>
     <td align="center"><strong>268</strong><br/>External repositories</td>
     <td align="center"><strong>1115</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 584 merged pull requests</summary>
+<summary>Browse all 585 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -436,6 +436,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#289](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/289) | fix: preserve quoted pipe arguments in shell | Merged |
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#305](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/305) | feat(kernel): support musl startup system calls | Merged |
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#329](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/329) | test: cover ArrayDeque removeLast edge cases | Merged |
+| [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#335](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/335) | Support configurable ping counts | Merged |
 | [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects) | [#169](https://github.com/jaikaran109/51_Web_Projects/pull/169) | Fix: add playable shapes game and correct layout | Merged |
 | [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects) | [#253](https://github.com/jaikaran109/51_Web_Projects/pull/253) | perf: optimize raster images and lazy-load page media | Merged |
 | [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects) | [#254](https://github.com/jaikaran109/51_Web_Projects/pull/254) | fix: add SEO metadata and SVG favicons to project pages | Merged |
@@ -711,11 +712,11 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | 20 |
 | [afrigov/afrigov](https://github.com/afrigov/afrigov) | 12 |
 | [DhruvHarani1/lyra](https://github.com/DhruvHarani1/lyra) | 11 |
+| [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | 9 |
 | [Sekelenao/Flinkboot](https://github.com/Sekelenao/Flinkboot) | 9 |
 | [yakew7/DesignHub](https://github.com/yakew7/DesignHub) | 9 |
 | [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | 8 |
 | [ismayilzeynal/tabulint-oss-az](https://github.com/ismayilzeynal/tabulint-oss-az) | 8 |
-| [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | 8 |
 | [Bubblegunn/ai-slop-linter](https://github.com/Bubblegunn/ai-slop-linter) | 7 |
 | [AnayDhawan/UCIP](https://github.com/AnayDhawan/UCIP) | 6 |
 | [Hosein-imani/hybrid-recommendation-system](https://github.com/Hosein-imani/hybrid-recommendation-system) | 6 |
@@ -976,7 +977,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **584** |
+| **Total** | **585** |
 
 </details>
 

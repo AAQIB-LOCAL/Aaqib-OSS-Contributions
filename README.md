@@ -10,7 +10,7 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>586</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>590</strong><br/>Merged upstream PRs</td>
     <td align="center"><strong>268</strong><br/>External repositories</td>
     <td align="center"><strong>1115</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 586 merged pull requests</summary>
+<summary>Browse all 590 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -331,6 +331,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | [#568](https://github.com/eyadstein/leaklens/pull/568) | test: cover RTL explanation output | Merged |
 | [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | [#569](https://github.com/eyadstein/leaklens/pull/569) | test: add prompt rendering golden files | Merged |
 | [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | [#651](https://github.com/eyadstein/leaklens/pull/651) | feat(readers): support JSONL and NDJSON datasets | Merged |
+| [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | [#652](https://github.com/eyadstein/leaklens/pull/652) | ci(release): validate citation release date | Merged |
 | [fatihserhatturan/noCap](https://github.com/fatihserhatturan/noCap) | [#24](https://github.com/fatihserhatturan/noCap/pull/24) | feat: export report as PNG | Merged |
 | [featherpanel-com/translations](https://github.com/featherpanel-com/translations) | [#14](https://github.com/featherpanel-com/translations/pull/14) | docs: correct README clone and sync instructions | Merged |
 | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | [#58](https://github.com/feimacode/open-design-agent-kit/pull/58) | docs: update bundled content counts | Merged |
@@ -367,6 +368,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [GianlucaBave/murmury](https://github.com/GianlucaBave/murmury) | [#15](https://github.com/GianlucaBave/murmury/pull/15) | Add Ollama and LM Studio local providers | Merged |
 | [GianlucaBave/murmury](https://github.com/GianlucaBave/murmury) | [#127](https://github.com/GianlucaBave/murmury/pull/127) | feat: make unambiguous source tags clickable | Merged |
 | [GillMacedo/racesift](https://github.com/GillMacedo/racesift) | [#11](https://github.com/GillMacedo/racesift/pull/11) | test: cover Windows race report paths | Merged |
+| [gmi-software/react-native-better-maps](https://github.com/gmi-software/react-native-better-maps) | [#201](https://github.com/gmi-software/react-native-better-maps/pull/201) | fix(ios): ignore marker long presses on Apple Maps | Merged |
 | [gmi-software/react-native-better-maps](https://github.com/gmi-software/react-native-better-maps) | [#202](https://github.com/gmi-software/react-native-better-maps/pull/202) | fix(ios): expose localized provider configuration errors | Merged |
 | [got-a-page/website](https://github.com/got-a-page/website) | [#21](https://github.com/got-a-page/website/pull/21) | feat: add answer-engine metadata and llms.txt | Merged |
 | [got-a-page/website](https://github.com/got-a-page/website) | [#30](https://github.com/got-a-page/website/pull/30) | feat: add sitemap and canonical page metadata | Merged |
@@ -413,6 +415,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | [#357](https://github.com/Huerte/algo-solutions/pull/357) | Optimize remove parentheses solution | Merged |
 | [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | [#446](https://github.com/Huerte/algo-solutions/pull/446) | Fix character triangle leading spacing | Merged |
 | [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | [#447](https://github.com/Huerte/algo-solutions/pull/447) | Fix Bigger Price ordering and duplicate handling | Merged |
+| [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | [#527](https://github.com/Huerte/algo-solutions/pull/527) | Fix Merge Intervals handling of nested ranges | Merged |
 | [Huseynteymurzade28/tuiba](https://github.com/Huseynteymurzade28/tuiba) | [#97](https://github.com/Huseynteymurzade28/tuiba/pull/97) | Add cargo-binstall release metadata | Merged |
 | [Huseynteymurzade28/tuiba](https://github.com/Huseynteymurzade28/tuiba) | [#99](https://github.com/Huseynteymurzade28/tuiba/pull/99) | Feat/configurable colour themes | Merged |
 | [Huseynteymurzade28/tuiba](https://github.com/Huseynteymurzade28/tuiba) | [#100](https://github.com/Huseynteymurzade28/tuiba/pull/100) | packaging: add Nix flake | Merged |
@@ -547,6 +550,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [openvibely/openvibely](https://github.com/openvibely/openvibely) | [#1709](https://github.com/openvibely/openvibely/pull/1709) | Avoid copying recording events on capture timer ticks | Merged |
 | [OpenWave-India/modeldiff](https://github.com/OpenWave-India/modeldiff) | [#47](https://github.com/OpenWave-India/modeldiff/pull/47) | feat(cli): add offline starter suite initializer | Merged |
 | [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | [#22](https://github.com/Orbit-xyz/orbit-docs/pull/22) | docs: add TypeScript SDK contract examples | Merged |
+| [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | [#28](https://github.com/Orbit-xyz/orbit-docs/pull/28) | docs: add contributor guidance, MIT license and edit links | Merged |
 | [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | [#29](https://github.com/Orbit-xyz/orbit-docs/pull/29) | feat: add sitemap, robots and custom 404 page | Merged |
 | [oscarbol09/jvm-mcp](https://github.com/oscarbol09/jvm-mcp) | [#97](https://github.com/oscarbol09/jvm-mcp/pull/97) | Fix/75 actuator default health | Merged |
 | [oscarbol09/jvm-mcp](https://github.com/oscarbol09/jvm-mcp) | [#181](https://github.com/oscarbol09/jvm-mcp/pull/181) | feat(cli): add JSON output to list, memory, and threads | Merged |
@@ -710,13 +714,13 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 
 | Repository | Merged PRs |
 |---|---:|
-| [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | 20 |
+| [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | 21 |
 | [afrigov/afrigov](https://github.com/afrigov/afrigov) | 12 |
 | [DhruvHarani1/lyra](https://github.com/DhruvHarani1/lyra) | 11 |
+| [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | 9 |
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | 9 |
 | [Sekelenao/Flinkboot](https://github.com/Sekelenao/Flinkboot) | 9 |
 | [yakew7/DesignHub](https://github.com/yakew7/DesignHub) | 9 |
-| [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | 8 |
 | [ismayilzeynal/tabulint-oss-az](https://github.com/ismayilzeynal/tabulint-oss-az) | 8 |
 | [Bubblegunn/ai-slop-linter](https://github.com/Bubblegunn/ai-slop-linter) | 7 |
 | [moizycodes/moizy-open-source-issues](https://github.com/moizycodes/moizy-open-source-issues) | 7 |
@@ -774,6 +778,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [MAKHMUDuz/melyar](https://github.com/MAKHMUDuz/melyar) | 3 |
 | [nitturkaryash/open-bpo](https://github.com/nitturkaryash/open-bpo) | 3 |
 | [openapi/gknowledge](https://github.com/openapi/gknowledge) | 3 |
+| [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | 3 |
 | [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) | 3 |
 | [rp2839/visio-mcp](https://github.com/rp2839/visio-mcp) | 3 |
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | 3 |
@@ -803,6 +808,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 2 |
 | [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | 2 |
 | [GianlucaBave/murmury](https://github.com/GianlucaBave/murmury) | 2 |
+| [gmi-software/react-native-better-maps](https://github.com/gmi-software/react-native-better-maps) | 2 |
 | [got-a-page/website](https://github.com/got-a-page/website) | 2 |
 | [Krrishkumar125/zod-india](https://github.com/Krrishkumar125/zod-india) | 2 |
 | [laaielichter/Godotwright](https://github.com/laaielichter/Godotwright) | 2 |
@@ -817,7 +823,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [nooriegarg/ContribIQ](https://github.com/nooriegarg/ContribIQ) | 2 |
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | 2 |
 | [olo-labs/olo-toolgate](https://github.com/olo-labs/olo-toolgate) | 2 |
-| [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | 2 |
 | [oscarbol09/jvm-mcp](https://github.com/oscarbol09/jvm-mcp) | 2 |
 | [PatrickAttankurugu/AfricaPEP](https://github.com/PatrickAttankurugu/AfricaPEP) | 2 |
 | [purahan/ros2_lingua](https://github.com/purahan/ros2_lingua) | 2 |
@@ -892,7 +897,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Gautam-aman/ResQNet](https://github.com/Gautam-aman/ResQNet) | 1 |
 | [ggfto/DroidDeck](https://github.com/ggfto/DroidDeck) | 1 |
 | [GillMacedo/racesift](https://github.com/GillMacedo/racesift) | 1 |
-| [gmi-software/react-native-better-maps](https://github.com/gmi-software/react-native-better-maps) | 1 |
 | [GotinhaAzul/Drops](https://github.com/GotinhaAzul/Drops) | 1 |
 | [GotUrBack-Public/MForce-Enhanced-Framework](https://github.com/GotUrBack-Public/MForce-Enhanced-Framework) | 1 |
 | [GuiDobelin/citerag](https://github.com/GuiDobelin/citerag) | 1 |
@@ -978,7 +982,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **586** |
+| **Total** | **590** |
 
 </details>
 

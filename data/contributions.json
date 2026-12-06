@@ -3,7 +3,7 @@
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
   "authoredPullRequestHighWatermark": 1115,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1115,
+  "lastObservedPublicAuthoredPullRequestCount": 1109,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -2176,6 +2176,16 @@
       "pullRequestNodeId": "PR_kwDOVRMti88AAAABRD2DRw"
     },
     {
+      "repository": "eyadstein/leaklens",
+      "number": 652,
+      "description": "ci(release): validate citation release date",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1427320203",
+      "pullRequestId": "6543454346",
+      "pullRequestNodeId": "PR_kwDOVRMti88AAAABRD2SRw"
+    },
+    {
       "repository": "fatihserhatturan/noCap",
       "number": 24,
       "description": "feat: export report as PNG",
@@ -2534,6 +2544,16 @@
       "repositoryId": "1442301317",
       "pullRequestId": "6264188614",
       "pullRequestNodeId": "PR_kwDOVffFhc8AAAABNkr7Gw"
+    },
+    {
+      "repository": "gmi-software/react-native-better-maps",
+      "number": 201,
+      "description": "fix(ios): ignore marker long presses on Apple Maps",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1280405740",
+      "pullRequestId": "5838099099",
+      "pullRequestNodeId": "PR_kwDOTFFw7M8AAAABIRHqgw"
     },
     {
       "repository": "gmi-software/react-native-better-maps",
@@ -2994,6 +3014,16 @@
       "repositoryId": "1027712578",
       "pullRequestId": "6658975722",
       "pullRequestNodeId": "PR_kwDOPUGmQs8AAAABSgA6fQ"
+    },
+    {
+      "repository": "Huerte/algo-solutions",
+      "number": 527,
+      "description": "Fix Merge Intervals handling of nested ranges",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1027712578",
+      "pullRequestId": "6810330160",
+      "pullRequestNodeId": "PR_kwDOPUGmQs8AAAABUXjxGA"
     },
     {
       "repository": "Huseynteymurzade28/tuiba",
@@ -4337,6 +4367,16 @@
     },
     {
       "repository": "Orbit-xyz/orbit-docs",
+      "number": 28,
+      "description": "docs: add contributor guidance, MIT license and edit links",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1386471309",
+      "pullRequestId": "6271262799",
+      "pullRequestNodeId": "PR_kwDOUqPfjc8AAAABNqKFDQ"
+    },
+    {
+      "repository": "Orbit-xyz/orbit-docs",
       "number": 29,
       "description": "feat: add sitemap, robots and custom 404 page",
       "firstRecordedIn": "GitHub Search API",
@@ -5510,7 +5550,7 @@
       "number": 24,
       "description": "test: cover fragmented SSE framing and invalid UTF-8",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1393724228",
       "pullRequestId": "6018847000",
       "pullRequestNodeId": "PR_kwDOUxKLRM8AAAABKgiFYw"
@@ -5610,7 +5650,7 @@
       "number": 56,
       "description": "Add palette import from Coolors URLs and hex codes",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5606337255",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABFZFUeA"
@@ -5620,7 +5660,7 @@
       "number": 57,
       "description": "perf(typography): virtualize font browser",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5606367082",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABFZGwtA"
@@ -5630,7 +5670,7 @@
       "number": 58,
       "description": "feat(pwa): add offline app shell",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5606445228",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABFZKjNQ"
@@ -5640,7 +5680,7 @@
       "number": 288,
       "description": "feat(effects): add highlighter text effect",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5910001943",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABJKB-MQ"
@@ -5650,7 +5690,7 @@
       "number": 289,
       "description": "feat(export): add Nuxt UI v3 token format",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5910228832",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABJKM__g"
@@ -5660,7 +5700,7 @@
       "number": 290,
       "description": "feat(background): add Memphis pattern generator",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5910390052",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABJKU2_w"
@@ -5670,7 +5710,7 @@
       "number": 292,
       "description": "feat(social): add Etsy shop banner template",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5919949241",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABJR0png"
@@ -5680,7 +5720,7 @@
       "number": 340,
       "description": "feat(colors): add EyeDropper support (#332)",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "5959340980",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABJxPwVg"
@@ -5690,7 +5730,7 @@
       "number": 570,
       "description": "fix(i18n): translate studio page titles",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1382677065",
       "pullRequestId": "6398454951",
       "pullRequestNodeId": "PR_kwDOUmn6Sc8AAAABPP2pDQ"
@@ -5700,7 +5740,7 @@
       "number": 526,
       "description": "Correct the Benefits Denial audit number",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1237601033",
       "pullRequestId": "5396814449",
       "pullRequestNodeId": "PR_kwDOScRLCc8AAAABCzASyA"
@@ -5710,7 +5750,7 @@
       "number": 527,
       "description": "Correct a numerical value in `index.html`",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1237601033",
       "pullRequestId": "5396942311",
       "pullRequestNodeId": "PR_kwDOScRLCc8AAAABCzG9qA"
@@ -5720,7 +5760,7 @@
       "number": 1141,
       "description": "Fix/1098 explainer python smoke tests",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1237601033",
       "pullRequestId": "6000611681",
       "pullRequestNodeId": "PR_kwDOScRLCc8AAAABKSNHXA"
@@ -5730,7 +5770,7 @@
       "number": 1212,
       "description": "test: cover generated file validation edge cases",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1237601033",
       "pullRequestId": "6056754114",
       "pullRequestNodeId": "PR_kwDOScRLCc8AAAABK-vOFQ"

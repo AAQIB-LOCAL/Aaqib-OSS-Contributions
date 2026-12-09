@@ -3,7 +3,7 @@
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
   "authoredPullRequestHighWatermark": 1115,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1109,
+  "lastObservedPublicAuthoredPullRequestCount": 1115,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -930,40 +930,40 @@
       "number": 18,
       "description": "test: assert exact provider host list parity",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1334523630",
+      "pullRequestId": "6264052044",
+      "pullRequestNodeId": "PR_kwDOT4s27s8AAAABNklDzQ"
     },
     {
       "repository": "blixvip/easyedit",
       "number": 56,
       "description": "fix(web): validate /api/new job options before spawning",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1372579511",
+      "pullRequestId": "6263792349",
+      "pullRequestNodeId": "PR_kwDOUc_mt88AAAABNkX1Qw"
     },
     {
       "repository": "blixvip/easyedit",
       "number": 59,
       "description": "Fix preview composition for --no-render builds",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1372579511",
+      "pullRequestId": "6264921599",
+      "pullRequestNodeId": "PR_kwDOUc_mt88AAAABNlQg_A"
     },
     {
       "repository": "blixvip/easyedit",
       "number": 63,
       "description": "Fix batch QA report row parsing",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1372579511",
+      "pullRequestId": "6383561423",
+      "pullRequestNodeId": "PR_kwDOUc_mt88AAAABPEFBZw"
     },
     {
       "repository": "blixvip/GenMotion",
@@ -971,7 +971,7 @@
       "description": "fix: make npm test work on Node 20",
       "firstRecordedIn": "GitHub Search API",
       "lastSeenInSearch": false,
-      "repositoryId": null,
+      "repositoryId": "1435016391",
       "pullRequestId": null,
       "pullRequestNodeId": null
     },
@@ -980,10 +980,10 @@
       "number": 47,
       "description": "chore: ignore generated film build output",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1390095889",
+      "pullRequestId": "6383424273",
+      "pullRequestNodeId": "PR_kwDOUtsuEc8AAAABPD-AMQ"
     },
     {
       "repository": "blixvip/MotionClone",
@@ -991,7 +991,7 @@
       "description": "fix: validate pasted video URLs before creating projects",
       "firstRecordedIn": "GitHub Search API",
       "lastSeenInSearch": false,
-      "repositoryId": null,
+      "repositoryId": "1363431253",
       "pullRequestId": null,
       "pullRequestNodeId": null
     },
@@ -1001,7 +1001,7 @@
       "description": "feat: add frame-step keyboard shortcuts",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
       "lastSeenInSearch": false,
-      "repositoryId": null,
+      "repositoryId": "1376258916",
       "pullRequestId": null,
       "pullRequestNodeId": null
     },
@@ -1011,7 +1011,7 @@
       "description": "feat(export): show estimated time remaining",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
       "lastSeenInSearch": false,
-      "repositoryId": null,
+      "repositoryId": "1376258916",
       "pullRequestId": null,
       "pullRequestNodeId": null
     },
@@ -1020,10 +1020,10 @@
       "number": 22,
       "description": "fix: improve preview page accessibility",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1376258916",
+      "pullRequestId": "6142014830",
+      "pullRequestNodeId": "PR_kwDOUggLZM8AAAABMC9OgA"
     },
     {
       "repository": "blixvip/NullMotion",
@@ -1031,7 +1031,7 @@
       "description": "test: comprehensively cover media streaming routes",
       "firstRecordedIn": "GitHub Search API",
       "lastSeenInSearch": false,
-      "repositoryId": null,
+      "repositoryId": "1376258916",
       "pullRequestId": null,
       "pullRequestNodeId": null
     },
@@ -1040,30 +1040,30 @@
       "number": 79,
       "description": "Stream MP4 exports directly to disk",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1376258916",
+      "pullRequestId": "6433649895",
+      "pullRequestNodeId": "PR_kwDOUggLZM8AAAABPr2bOg"
     },
     {
       "repository": "blixvip/stick",
       "number": 18,
       "description": "Fix safeName output validation",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1431555871",
+      "pullRequestId": "6383659518",
+      "pullRequestNodeId": "PR_kwDOVVPPH88AAAABPEKBmg"
     },
     {
       "repository": "blixvip/thumbnail-studio",
       "number": 19,
       "description": "fix(desktop): preserve keyboard focus when toggling favorites",
       "firstRecordedIn": "GitHub Search API",
-      "lastSeenInSearch": false,
-      "repositoryId": null,
-      "pullRequestId": null,
-      "pullRequestNodeId": null
+      "lastSeenInSearch": true,
+      "repositoryId": "1373727374",
+      "pullRequestId": "6383739138",
+      "pullRequestNodeId": "PR_kwDOUeFqjs8AAAABPEOMVA"
     },
     {
       "repository": "blorpleapp/blorple",
@@ -1634,6 +1634,16 @@
       "repositoryId": "1352062941",
       "pullRequestId": "5361038218",
       "pullRequestNodeId": "PR_kwDOUJbX3c8AAAABCWyhvA"
+    },
+    {
+      "repository": "deimos-hq/ratchet",
+      "number": 83,
+      "description": "test: add direct normalizeText property coverage",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1352062941",
+      "pullRequestId": "6214366990",
+      "pullRequestNodeId": "PR_kwDOUJbX3c8AAAABM85MRA"
     },
     {
       "repository": "deimos-hq/wardlatch",
@@ -4226,6 +4236,16 @@
       "pullRequestNodeId": "PR_kwDOU6l4x88AAAABQTsktQ"
     },
     {
+      "repository": "NycolazSec/tcpcat",
+      "number": 161,
+      "description": "docs: document scan exit status",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1363251641",
+      "pullRequestId": "6831163343",
+      "pullRequestNodeId": "PR_kwDOUUGRuc8AAAABUn5n2Q"
+    },
+    {
       "repository": "oasamz09-ctrl/standup-digest",
       "number": 4,
       "description": "Add ready-made question templates",
@@ -4644,6 +4664,16 @@
       "repositoryId": "1421903125",
       "pullRequestId": "6395593762",
       "pullRequestNodeId": "PR_kwDOVMCFFc8AAAABPNoBdg"
+    },
+    {
+      "repository": "rayl15/OpenVision",
+      "number": 79,
+      "description": "Add voice command to start a new conversation",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1153550046",
+      "pullRequestId": "6522985972",
+      "pullRequestNodeId": "PR_kwDORMHG3s8AAAABQz0UTQ"
     },
     {
       "repository": "recodehive/Opensource-practice",
@@ -5890,7 +5920,7 @@
       "number": 5,
       "description": "feat: classify common Chrome permissions",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1317228495",
       "pullRequestId": "6070798634",
       "pullRequestNodeId": "PR_kwDOToNPz88AAAABLKDEXg"
@@ -5900,7 +5930,7 @@
       "number": 6,
       "description": "test: compile README example as doctest",
       "firstRecordedIn": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-      "lastSeenInSearch": true,
+      "lastSeenInSearch": false,
       "repositoryId": "1317228495",
       "pullRequestId": "6070802313",
       "pullRequestNodeId": "PR_kwDOToNPz88AAAABLKDP7w"

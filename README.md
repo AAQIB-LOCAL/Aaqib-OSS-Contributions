@@ -10,8 +10,8 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>590</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>268</strong><br/>External repositories</td>
+    <td align="center"><strong>593</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>270</strong><br/>External repositories</td>
     <td align="center"><strong>1115</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 590 merged pull requests</summary>
+<summary>Browse all 593 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -277,6 +277,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [DeandreT/ferrule](https://github.com/DeandreT/ferrule) | [#1120](https://github.com/DeandreT/ferrule/pull/1120) | feat(linux): add desktop and AppStream metadata | Merged |
 | [deimos-hq/ratchet](https://github.com/deimos-hq/ratchet) | [#12](https://github.com/deimos-hq/ratchet/pull/12) | test: enforce source file headers | Merged |
 | [deimos-hq/ratchet](https://github.com/deimos-hq/ratchet) | [#13](https://github.com/deimos-hq/ratchet/pull/13) | test: fuzz MCP JSON-RPC parser | Merged |
+| [deimos-hq/ratchet](https://github.com/deimos-hq/ratchet) | [#83](https://github.com/deimos-hq/ratchet/pull/83) | test: add direct normalizeText property coverage | Merged |
 | [deimos-hq/wardlatch](https://github.com/deimos-hq/wardlatch) | [#36](https://github.com/deimos-hq/wardlatch/pull/36) | test: add seeded property coverage for version comparison | Merged |
 | [deimos-hq/wardlatch](https://github.com/deimos-hq/wardlatch) | [#40](https://github.com/deimos-hq/wardlatch/pull/40) | test: add seeded properties for hidden-character escaping | Merged |
 | [dgesteves/onsystem](https://github.com/dgesteves/onsystem) | [#234](https://github.com/dgesteves/onsystem/pull/234) | fix: explain when no components are available | Merged |
@@ -536,6 +537,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks) | [#389](https://github.com/noruzzamans/gslider-blocks/pull/389) | fix(mcp): stop fabricating media attachment IDs | Merged |
 | [nrzz/claude-code-notify](https://github.com/nrzz/claude-code-notify) | [#4](https://github.com/nrzz/claude-code-notify/pull/4) | Add Pushover notification channel | Merged |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | [#14](https://github.com/nrzz/claude-cost-guard/pull/14) | feat: add budget check command | Merged |
+| [NycolazSec/tcpcat](https://github.com/NycolazSec/tcpcat) | [#161](https://github.com/NycolazSec/tcpcat/pull/161) | docs: document scan exit status | Merged |
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | [#4](https://github.com/oasamz09-ctrl/standup-digest/pull/4) | Add ready-made question templates | Merged |
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | [#6](https://github.com/oasamz09-ctrl/standup-digest/pull/6) | docs: clarify Google Forms quick start | Merged |
 | [olo-labs/olo-toolgate](https://github.com/olo-labs/olo-toolgate) | [#200](https://github.com/olo-labs/olo-toolgate/pull/200) | Docs/json validate examples | Merged |
@@ -578,6 +580,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) | [#162](https://github.com/rakeshnitb23/toolism/pull/162) | Feat/action mcp timeout | Merged |
 | [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) | [#165](https://github.com/rakeshnitb23/toolism/pull/165) | docs: add feature request issue form | Merged |
 | [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) | [#190](https://github.com/rakeshnitb23/toolism/pull/190) | test(mcp): cover stderr tail edge cases | Merged |
+| [rayl15/OpenVision](https://github.com/rayl15/OpenVision) | [#79](https://github.com/rayl15/OpenVision/pull/79) | Add voice command to start a new conversation | Merged |
 | [recodehive/Opensource-practice](https://github.com/recodehive/Opensource-practice) | [#216](https://github.com/recodehive/Opensource-practice/pull/216) | Add aaqibhafeez khan | Merged |
 | [RhinoLink-Tech/data-fabric](https://github.com/RhinoLink-Tech/data-fabric) | [#773](https://github.com/RhinoLink-Tech/data-fabric/pull/773) | fix(hudi): validate latest incremental commit count | Merged |
 | [RhinoLink-Tech/data-fabric](https://github.com/RhinoLink-Tech/data-fabric) | [#774](https://github.com/RhinoLink-Tech/data-fabric/pull/774) | fix(delta): report vacuum as unsupported | Merged |
@@ -710,7 +713,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 268 external repositories</summary>
+<summary>Browse merged PR counts across 270 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -765,6 +768,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Bubblegunn/product-engineer](https://github.com/Bubblegunn/product-engineer) | 3 |
 | [cellrishi-code/claude-skills-atlas](https://github.com/cellrishi-code/claude-skills-atlas) | 3 |
 | [codepiyusss/open_source_issue_contribution](https://github.com/codepiyusss/open_source_issue_contribution) | 3 |
+| [deimos-hq/ratchet](https://github.com/deimos-hq/ratchet) | 3 |
 | [eugenioenko/ttt](https://github.com/eugenioenko/ttt) | 3 |
 | [flisk-sh/flisk](https://github.com/flisk-sh/flisk) | 3 |
 | [flisk-sh/run-my-agents](https://github.com/flisk-sh/run-my-agents) | 3 |
@@ -801,7 +805,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [codekongdev/plz](https://github.com/codekongdev/plz) | 2 |
 | [crbtgab/housing-records](https://github.com/crbtgab/housing-records) | 2 |
 | [cubrid-lab/cubrid-mcp-server](https://github.com/cubrid-lab/cubrid-mcp-server) | 2 |
-| [deimos-hq/ratchet](https://github.com/deimos-hq/ratchet) | 2 |
 | [deimos-hq/wardlatch](https://github.com/deimos-hq/wardlatch) | 2 |
 | [dheerajjha/reviewer](https://github.com/dheerajjha/reviewer) | 2 |
 | [enlike21/ClimbUp](https://github.com/enlike21/ClimbUp) | 2 |
@@ -938,6 +941,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks) | 1 |
 | [nrzz/claude-code-notify](https://github.com/nrzz/claude-code-notify) | 1 |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 |
+| [NycolazSec/tcpcat](https://github.com/NycolazSec/tcpcat) | 1 |
 | [Open-Glassbeetle/glassbeetle](https://github.com/Open-Glassbeetle/glassbeetle) | 1 |
 | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 1 |
 | [openapi/contributors](https://github.com/openapi/contributors) | 1 |
@@ -952,6 +956,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Prabodh-dev/fairly](https://github.com/Prabodh-dev/fairly) | 1 |
 | [pug-sh/pug](https://github.com/pug-sh/pug) | 1 |
 | [rafaelsilvabr/pdfHandler](https://github.com/rafaelsilvabr/pdfHandler) | 1 |
+| [rayl15/OpenVision](https://github.com/rayl15/OpenVision) | 1 |
 | [recodehive/Opensource-practice](https://github.com/recodehive/Opensource-practice) | 1 |
 | [rohit746/pdf-view.nvim](https://github.com/rohit746/pdf-view.nvim) | 1 |
 | [rotorflight/rotorflight-lua-ethos-suite](https://github.com/rotorflight/rotorflight-lua-ethos-suite) | 1 |
@@ -982,7 +987,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **590** |
+| **Total** | **593** |
 
 </details>
 

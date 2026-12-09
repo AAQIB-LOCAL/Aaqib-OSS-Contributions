@@ -8,6 +8,7 @@ import (
 	"strconv"
 	"sync/atomic"
 	"testing"
+	"time"
 )
 
 func TestSearchPullRequestsPaginatesAndDeduplicates(t *testing.T) {
@@ -33,7 +34,7 @@ func TestSearchPullRequestsPaginatesAndDeduplicates(t *testing.T) {
 	if count != 101 || len(items) != 101 || calls.Load() != 2 { t.Fatalf("count=%d items=%d calls=%d", count, len(items), calls.Load()) }
 }
 
-func TestSearchPullRequestsRetriesIncompleteResultsThreeTimes(t *testing.T) {
+func TestSearchPullRequestsRetriesIncompleteResultsWithBackoff(t *testing.T) {
 	var calls atomic.Int32
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		calls.Add(1)
@@ -83,6 +84,43 @@ func TestAuthoredPullRequestCountUsesUnauthenticatedSearch(t *testing.T) {
 	client.APIBaseURL = server.URL
 	count, err := client.FetchAuthoredPullRequestCount(context.Background(), "Aaqibhafeezkhan")
 	if err != nil || count != 27 { t.Fatalf("count=%d err=%v", count, err) }
+}
+
+
+func TestSearchPullRequestsRetriesSecondaryRateLimitAndHonorsRetryAfter(t *testing.T) {
+	var calls atomic.Int32
+	var delays []time.Duration
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if calls.Add(1) == 1 {
+			w.Header().Set("Retry-After", "75")
+			w.Header().Set("X-RateLimit-Remaining", "0")
+			http.Error(w, "You have exceeded a secondary rate limit.", http.StatusForbidden)
+			return
+		}
+		_ = json.NewEncoder(w).Encode(GitHubSearchResponse{TotalCount: int64Pointer(0), Items: []SearchPullRequest{}})
+	}))
+	defer server.Close()
+	client := NewGitHubClient("test-token")
+	client.APIBaseURL = server.URL
+	client.Wait = func(_ context.Context, delay time.Duration) error { delays = append(delays, delay); return nil }
+	count, items, err := client.SearchPullRequests(context.Background(), "author:test is:pr")
+	if err != nil { t.Fatal(err) }
+	if count != 0 || len(items) != 0 || calls.Load() != 2 { t.Fatalf("count=%d items=%d calls=%d", count, len(items), calls.Load()) }
+	if len(delays) != 1 || delays[0] < 75*time.Second { t.Fatalf("retry delays = %v, want at least 75s", delays) }
+}
+
+func TestSearchPullRequestsDoesNotRetryUnauthorized(t *testing.T) {
+	var calls atomic.Int32
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		calls.Add(1)
+		http.Error(w, "bad credentials", http.StatusUnauthorized)
+	}))
+	defer server.Close()
+	client := NewGitHubClient("test-token")
+	client.APIBaseURL = server.URL
+	client.Wait = func(context.Context, time.Duration) error { t.Fatal("unexpected retry wait"); return nil }
+	_, _, err := client.SearchPullRequests(context.Background(), "author:test is:pr")
+	if err == nil || calls.Load() != 1 { t.Fatalf("err=%v calls=%d", err, calls.Load()) }
 }
 
 func int64Pointer(value int64) *int64 { return &value }

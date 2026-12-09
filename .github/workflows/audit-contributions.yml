@@ -2,7 +2,7 @@ name: Contribution Audit
 
 on:
   schedule:
-    - cron: "30 3 * * *"
+    - cron: "30 3 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Check out source revision
         uses: actions/checkout@v4

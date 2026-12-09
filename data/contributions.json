@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-  "authoredPullRequestHighWatermark": 1115,
+  "authoredPullRequestHighWatermark": 1118,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1115,
+  "lastObservedPublicAuthoredPullRequestCount": 1118,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -5074,6 +5074,16 @@
       "repositoryId": "1038911474",
       "pullRequestId": "6032007267",
       "pullRequestNodeId": "PR_kwDOPeyH8s8AAAABKqy-PQ"
+    },
+    {
+      "repository": "snowops-oss/snowopslabs",
+      "number": 295,
+      "description": "test(store): cover cross-version schema migration",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1343099962",
+      "pullRequestId": "6846093157",
+      "pullRequestNodeId": "PR_kwDOUA4UOs8AAAABUz2_xw"
     },
     {
       "repository": "SpiliosDimakopoulos/fintwin",

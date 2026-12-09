@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>593</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>270</strong><br/>External repositories</td>
-    <td align="center"><strong>1115</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>594</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>271</strong><br/>External repositories</td>
+    <td align="center"><strong>1118</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 593 merged pull requests</summary>
+<summary>Browse all 594 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -621,6 +621,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [sid-lakhani/erml](https://github.com/sid-lakhani/erml) | [#13](https://github.com/sid-lakhani/erml/pull/13) | docs: document edge cases and CPU inference benchmarks | Merged |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#7](https://github.com/skdas20/SkeoTrace/pull/7) | test: cover ledger hash chain and Merkle integrity | Merged |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#8](https://github.com/skdas20/SkeoTrace/pull/8) | Add Hindi translations to public trace page | Merged |
+| [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | [#295](https://github.com/snowops-oss/snowopslabs/pull/295) | test(store): cover cross-version schema migration | Merged |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | [#48](https://github.com/SpiliosDimakopoulos/fintwin/pull/48) | Document public export and universe functions | Merged |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | [#49](https://github.com/SpiliosDimakopoulos/fintwin/pull/49) | Fix accessible names for scenario and forecast charts | Merged |
 | [stlynnxx/EclecticElectronics](https://github.com/stlynnxx/EclecticElectronics) | [#26](https://github.com/stlynnxx/EclecticElectronics/pull/26) | Validate uploaded quote images | Merged |
@@ -713,7 +714,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 270 external repositories</summary>
+<summary>Browse merged PR counts across 271 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -967,6 +968,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [sdlc-pro/spring-lens](https://github.com/sdlc-pro/spring-lens) | 1 |
 | [semlith/semlith](https://github.com/semlith/semlith) | 1 |
 | [sid-lakhani/erml](https://github.com/sid-lakhani/erml) | 1 |
+| [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | 1 |
 | [stlynnxx/EclecticElectronics](https://github.com/stlynnxx/EclecticElectronics) | 1 |
 | [Tawjjeh/TalebElm](https://github.com/Tawjjeh/TalebElm) | 1 |
 | [terraplane-org/terraplane](https://github.com/terraplane-org/terraplane) | 1 |
@@ -987,7 +989,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **593** |
+| **Total** | **594** |
 
 </details>
 
@@ -1004,7 +1006,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1115 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1118 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

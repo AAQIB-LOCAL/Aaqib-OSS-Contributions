@@ -140,7 +140,7 @@ func (c *GitHubClient) getJSONWithRetry(ctx context.Context, path string, params
 		if err == nil { return nil }
 		lastError = err
 		var apiError *APIError
-		if attempt == maxSearchAttempts || errors.As(err, &apiError) || !shouldRetrySearch(err) { break }
+		if attempt == maxSearchAttempts || !shouldRetrySearch(err) { break }
 		delay := searchRetryDelay(attempt, err)
 		if c.Logger != nil { c.Logger.Printf("GitHub API request %s failed on attempt %d/%d; retrying in %s: %v", path, attempt, maxSearchAttempts, delay.Round(time.Second), err) }
 		wait := c.Wait

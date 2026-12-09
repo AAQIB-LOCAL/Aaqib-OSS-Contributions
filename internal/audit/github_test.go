@@ -57,7 +57,7 @@ func TestSearchPullRequestsRejectsMoreThanOneThousandResults(t *testing.T) {
 	client := NewGitHubClient("test-token")
 	client.APIBaseURL = server.URL
 	_, _, err := client.SearchPullRequests(context.Background(), "author:test is:pr")
-	if err == nil || calls.Load() != maxSearchAttempts { t.Fatalf("err=%v calls=%d", err, calls.Load()) }
+	if err == nil || calls.Load() != 1 { t.Fatalf("err=%v calls=%d; expected immediate rejection after one request", err, calls.Load()) }
 }
 
 func TestHistoricalRepository404IsRetainedButLive404Fails(t *testing.T) {
@@ -121,6 +121,28 @@ func TestSearchPullRequestsDoesNotRetryUnauthorized(t *testing.T) {
 	client.Wait = func(context.Context, time.Duration) error { t.Fatal("unexpected retry wait"); return nil }
 	_, _, err := client.SearchPullRequests(context.Background(), "author:test is:pr")
 	if err == nil || calls.Load() != 1 { t.Fatalf("err=%v calls=%d", err, calls.Load()) }
+}
+
+
+func TestAuthoredPullRequestCountRetriesSecondaryRateLimit(t *testing.T) {
+	var calls atomic.Int32
+	var delays []time.Duration
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if calls.Add(1) == 1 {
+			w.Header().Set("Retry-After", "60")
+			http.Error(w, "You have exceeded a secondary rate limit.", http.StatusForbidden)
+			return
+		}
+		_, _ = w.Write([]byte("{\"total_count\":42}"))
+	}))
+	defer server.Close()
+	client := NewGitHubClient("test-token")
+	client.APIBaseURL = server.URL
+	client.Wait = func(_ context.Context, delay time.Duration) error { delays = append(delays, delay); return nil }
+	count, err := client.FetchAuthoredPullRequestCount(context.Background(), "test")
+	if err != nil { t.Fatal(err) }
+	if count != 42 || calls.Load() != 2 { t.Fatalf("count=%d calls=%d", count, calls.Load()) }
+	if len(delays) != 1 || delays[0] < 60*time.Second { t.Fatalf("retry delays=%v; want at least 60s", delays) }
 }
 
 func int64Pointer(value int64) *int64 { return &value }

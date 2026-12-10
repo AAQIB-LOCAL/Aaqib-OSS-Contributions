@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>594</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>271</strong><br/>External repositories</td>
-    <td align="center"><strong>1118</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>598</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>272</strong><br/>External repositories</td>
+    <td align="center"><strong>1133</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 594 merged pull requests</summary>
+<summary>Browse all 598 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -170,6 +170,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [anonhym/latelier](https://github.com/anonhym/latelier) | [#784](https://github.com/anonhym/latelier/pull/784) | Keep navigator rows stable during pointer interactions | Merged |
 | [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops) | [#441](https://github.com/answerLoops/answerLoops/pull/441) | Feat/article supplied context usage | Merged |
 | [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops) | [#612](https://github.com/answerLoops/answerLoops/pull/612) | test(email): lock setup section mount-only fetches | Merged |
+| [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops) | [#846](https://github.com/answerLoops/answerLoops/pull/846) | fix(tickets): render Slack mrkdwn in ticket messages | Merged |
 | [argus-code-scanning/argus-codescan-mcp](https://github.com/argus-code-scanning/argus-codescan-mcp) | [#155](https://github.com/argus-code-scanning/argus-codescan-mcp/pull/155) | feat(ml): detect direct LLM output flowing into dangerous sinks | Merged |
 | [argus-code-scanning/argus-codescan-mcp](https://github.com/argus-code-scanning/argus-codescan-mcp) | [#253](https://github.com/argus-code-scanning/argus-codescan-mcp/pull/253) | feat(ml): detect unbounded LLM consumption | Merged |
 | [argus-code-scanning/argus-codescan-mcp](https://github.com/argus-code-scanning/argus-codescan-mcp) | [#254](https://github.com/argus-code-scanning/argus-codescan-mcp/pull/254) | feat(scanner): detect ReDoS patterns in compiled regexes   Open PR creation page | Merged |
@@ -542,6 +543,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | [#6](https://github.com/oasamz09-ctrl/standup-digest/pull/6) | docs: clarify Google Forms quick start | Merged |
 | [olo-labs/olo-toolgate](https://github.com/olo-labs/olo-toolgate) | [#200](https://github.com/olo-labs/olo-toolgate/pull/200) | Docs/json validate examples | Merged |
 | [olo-labs/olo-toolgate](https://github.com/olo-labs/olo-toolgate) | [#276](https://github.com/olo-labs/olo-toolgate/pull/276) | docs: add automated Markdown link validation | Merged |
+| [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | [#460](https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/460) | Fix is_arabizi detection for Arabic presentation forms | Merged |
 | [Open-Glassbeetle/glassbeetle](https://github.com/Open-Glassbeetle/glassbeetle) | [#372](https://github.com/Open-Glassbeetle/glassbeetle/pull/372) | ci: compile Rust desktop shell in CI | Merged |
 | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | [#1316](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1316) | fix(logging): isolate failures during log emission | Merged |
 | [openapi/contributors](https://github.com/openapi/contributors) | [#4](https://github.com/openapi/contributors/pull/4) | docs: add Aaqibhafeez Khan to contributors | Merged |
@@ -597,6 +599,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [rp2839/visio-mcp](https://github.com/rp2839/visio-mcp) | [#102](https://github.com/rp2839/visio-mcp/pull/102) | docs(a02): add current-build manual acceptance record | Merged |
 | [rp2839/visio-mcp](https://github.com/rp2839/visio-mcp) | [#103](https://github.com/rp2839/visio-mcp/pull/103) | docs(a03): add cross-environment acceptance matrix | Merged |
 | [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) | [#45](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/45) | fix: ask before destructive git clean commands | Merged |
+| [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) | [#88](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/88) | docs: add Linux and WSL setup guide | Merged |
 | [scs0209/claude-locator](https://github.com/scs0209/claude-locator) | [#8](https://github.com/scs0209/claude-locator/pull/8) | Feat/issue 2 svelte 4 example | Merged |
 | [sdageltc/agent-durability-bench](https://github.com/sdageltc/agent-durability-bench) | [#8](https://github.com/sdageltc/agent-durability-bench/pull/8) | feat: add AutoGen AgentChat v0.4 adapter (#4) | Merged |
 | [sdageltc/letitloop](https://github.com/sdageltc/letitloop) | [#113](https://github.com/sdageltc/letitloop/pull/113) | feat: add interactive WAL crash recovery visualizer (#90) | Merged |
@@ -706,6 +709,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [yoavnir/specs2016](https://github.com/yoavnir/specs2016) | [#515](https://github.com/yoavnir/specs2016/pull/515) | Issue #504 - generate manpage automatically | Merged |
 | [yoavnir/specs2016](https://github.com/yoavnir/specs2016) | [#532](https://github.com/yoavnir/specs2016/pull/532) | docs: add TODclock conversion examples (#496) | Merged |
 | [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | [#571](https://github.com/zabuton-app/meguri/pull/571) | fix: open folders from anywhere on the folder card | Merged |
+| [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | [#951](https://github.com/zabuton-app/meguri/pull/951) | test(phone): make broken-image test deterministic | Merged |
 | [zovo-one/crx-permission-risk](https://github.com/zovo-one/crx-permission-risk) | [#5](https://github.com/zovo-one/crx-permission-risk/pull/5) | feat: classify common Chrome permissions | Merged |
 | [zovo-one/crx-permission-risk](https://github.com/zovo-one/crx-permission-risk) | [#6](https://github.com/zovo-one/crx-permission-risk/pull/6) | test: compile README example as doctest | Merged |
 
@@ -714,7 +718,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 271 external repositories</summary>
+<summary>Browse merged PR counts across 272 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -763,6 +767,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [aamirtechs/beforeyoupaste](https://github.com/aamirtechs/beforeyoupaste) | 3 |
 | [AkulTyagi11/StarStruck](https://github.com/AkulTyagi11/StarStruck) | 3 |
 | [anonhym/latelier](https://github.com/anonhym/latelier) | 3 |
+| [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops) | 3 |
 | [argus-code-scanning/argus-codescan-mcp](https://github.com/argus-code-scanning/argus-codescan-mcp) | 3 |
 | [Avenx-JS/avenx-js](https://github.com/Avenx-JS/avenx-js) | 3 |
 | [blixvip/easyedit](https://github.com/blixvip/easyedit) | 3 |
@@ -795,7 +800,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [agentsmith-tools/maintainer-agent](https://github.com/agentsmith-tools/maintainer-agent) | 2 |
 | [alok-108/phantom](https://github.com/alok-108/phantom) | 2 |
 | [amirbena/code-review-skill](https://github.com/amirbena/code-review-skill) | 2 |
-| [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops) | 2 |
 | [arminazimi/evergreen](https://github.com/arminazimi/evergreen) | 2 |
 | [basitalisandhu/agent-config-audit](https://github.com/basitalisandhu/agent-config-audit) | 2 |
 | [bhargavchintam/llm-inference](https://github.com/bhargavchintam/llm-inference) | 2 |
@@ -832,6 +836,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [purahan/ros2_lingua](https://github.com/purahan/ros2_lingua) | 2 |
 | [RhinoLink-Tech/data-fabric](https://github.com/RhinoLink-Tech/data-fabric) | 2 |
 | [Robert-GeorgeDev/ValidRO](https://github.com/Robert-GeorgeDev/ValidRO) | 2 |
+| [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) | 2 |
 | [seep-labs/cablegram-server](https://github.com/seep-labs/cablegram-server) | 2 |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | 2 |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | 2 |
@@ -845,6 +850,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Xdabier/themerchantengine](https://github.com/Xdabier/themerchantengine) | 2 |
 | [xlebore3o4ka/llvnim23](https://github.com/xlebore3o4ka/llvnim23) | 2 |
 | [Yjnnev/Lab-Track](https://github.com/Yjnnev/Lab-Track) | 2 |
+| [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 2 |
 | [zovo-one/crx-permission-risk](https://github.com/zovo-one/crx-permission-risk) | 2 |
 | [aaliya1719/Odyssey](https://github.com/aaliya1719/Odyssey) | 1 |
 | [aamirtechs/ratecon-reader](https://github.com/aamirtechs/ratecon-reader) | 1 |
@@ -943,6 +949,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [nrzz/claude-code-notify](https://github.com/nrzz/claude-code-notify) | 1 |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 |
 | [NycolazSec/tcpcat](https://github.com/NycolazSec/tcpcat) | 1 |
+| [omarelshamy25x/shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) | 1 |
 | [Open-Glassbeetle/glassbeetle](https://github.com/Open-Glassbeetle/glassbeetle) | 1 |
 | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 1 |
 | [openapi/contributors](https://github.com/openapi/contributors) | 1 |
@@ -961,7 +968,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [recodehive/Opensource-practice](https://github.com/recodehive/Opensource-practice) | 1 |
 | [rohit746/pdf-view.nvim](https://github.com/rohit746/pdf-view.nvim) | 1 |
 | [rotorflight/rotorflight-lua-ethos-suite](https://github.com/rotorflight/rotorflight-lua-ethos-suite) | 1 |
-| [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) | 1 |
 | [scs0209/claude-locator](https://github.com/scs0209/claude-locator) | 1 |
 | [sdageltc/agent-durability-bench](https://github.com/sdageltc/agent-durability-bench) | 1 |
 | [sdageltc/letitloop](https://github.com/sdageltc/letitloop) | 1 |
@@ -988,8 +994,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [wheelgap/tracker](https://github.com/wheelgap/tracker) | 1 |
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
-| [zabuton-app/meguri](https://github.com/zabuton-app/meguri) | 1 |
-| **Total** | **594** |
+| **Total** | **598** |
 
 </details>
 
@@ -1006,7 +1011,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1118 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1133 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-  "authoredPullRequestHighWatermark": 1118,
+  "authoredPullRequestHighWatermark": 1133,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1118,
+  "lastObservedPublicAuthoredPullRequestCount": 1133,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -564,6 +564,16 @@
       "repositoryId": "1338958542",
       "pullRequestId": "6421757174",
       "pullRequestNodeId": "PR_kwDOT87izs8AAAABPiL72w"
+    },
+    {
+      "repository": "answerLoops/answerLoops",
+      "number": 846,
+      "description": "fix(tickets): render Slack mrkdwn in ticket messages",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1338958542",
+      "pullRequestId": "6898433455",
+      "pullRequestNodeId": "PR_kwDOT87izs8AAAABVeOiAg"
     },
     {
       "repository": "argus-code-scanning/argus-codescan-mcp",
@@ -4286,6 +4296,16 @@
       "pullRequestNodeId": "PR_kwDOUfLMJc8AAAABMCie0A"
     },
     {
+      "repository": "omarelshamy25x/shamy-arabic-nlp",
+      "number": 460,
+      "description": "Fix is_arabizi detection for Arabic presentation forms",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1478773558",
+      "pullRequestId": "6907579335",
+      "pullRequestNodeId": "PR_kwDOWCRLNs8AAAABVlpleg"
+    },
+    {
       "repository": "Open-Glassbeetle/glassbeetle",
       "number": 372,
       "description": "ci: compile Rust desktop shell in CI",
@@ -4834,6 +4854,16 @@
       "repositoryId": "1437449722",
       "pullRequestId": "6574748602",
       "pullRequestNodeId": "PR_kwDOVa29-s8AAAABRc96xA"
+    },
+    {
+      "repository": "saksham10arora-dotcom/everything-claude-codex",
+      "number": 88,
+      "description": "docs: add Linux and WSL setup guide",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1437449722",
+      "pullRequestId": "6910162623",
+      "pullRequestNodeId": "PR_kwDOVa29-s8AAAABVntahA"
     },
     {
       "repository": "scs0209/claude-locator",
@@ -5924,6 +5954,16 @@
       "repositoryId": "1298298509",
       "pullRequestId": "6487092590",
       "pullRequestNodeId": "PR_kwDOTWJ2jc8AAAABQW8eIw"
+    },
+    {
+      "repository": "zabuton-app/meguri",
+      "number": 951,
+      "description": "test(phone): make broken-image test deterministic",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1298298509",
+      "pullRequestId": "6909506487",
+      "pullRequestNodeId": "PR_kwDOTWJ2jc8AAAABVnL_qA"
     },
     {
       "repository": "zovo-one/crx-permission-risk",

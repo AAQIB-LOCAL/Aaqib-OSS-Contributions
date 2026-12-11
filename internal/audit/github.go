@@ -67,6 +67,30 @@ type GitHubSearchResponse struct {
 	Items             []SearchPullRequest `json:"items"`
 }
 
+type searchResultLimitError struct {
+	count int64
+}
+
+func (e *searchResultLimitError) Error() string {
+	return fmt.Sprintf(
+		"GitHub Search API returned %d results, exceeding its 1,000-result pagination limit",
+		e.count,
+	)
+}
+
+type unpartitionableSearchRangeError struct {
+	count     int64
+	timestamp time.Time
+}
+
+func (e *unpartitionableSearchRangeError) Error() string {
+	return fmt.Sprintf(
+		"GitHub Search API returned %d results for merged timestamp %s, which still exceeds the 1,000-result limit at one-second precision; refusing to publish an incomplete audit",
+		e.count,
+		e.timestamp.Format(time.RFC3339),
+	)
+}
+
 type GitHubRepositoryResponse struct {
 	ID       int64  `json:"id"`
 	FullName string `json:"full_name"`
@@ -167,27 +191,132 @@ func (c *GitHubClient) FetchAuthoredPullRequestCount(ctx context.Context, author
 
 func (c *GitHubClient) SearchPullRequests(ctx context.Context, query string) (int64, []SearchPullRequest, error) {
 	var lastError error
+	attempts := 0
 	for attempt := 1; attempt <= maxSearchAttempts; attempt++ {
-		count, items, err := c.searchPullRequestsOnce(ctx, query)
-		if err == nil { return count, items, nil }
+		attempts = attempt
+		count, items, err := c.searchPullRequests(ctx, query)
+		if err == nil {
+			return count, items, nil
+		}
 		lastError = err
-		if c.Logger != nil { c.Logger.Printf("Contribution search attempt %d/%d failed: %v", attempt, maxSearchAttempts, err) }
-		if attempt == maxSearchAttempts || !shouldRetrySearch(err) { break }
+		if c.Logger != nil {
+			c.Logger.Printf("Contribution search attempt %d/%d failed: %v", attempt, maxSearchAttempts, err)
+		}
+		if attempt == maxSearchAttempts || !shouldRetrySearch(err) {
+			break
+		}
 		delay := searchRetryDelay(attempt, err)
-		if c.Logger != nil { c.Logger.Printf("Retrying contribution search in %s", delay.Round(time.Second)) }
+		if c.Logger != nil {
+			c.Logger.Printf("Retrying contribution search in %s", delay.Round(time.Second))
+		}
 		wait := c.Wait
-		if wait == nil { wait = waitContext }
-		if waitErr := wait(ctx, delay); waitErr != nil { return 0, nil, fmt.Errorf("wait before contribution search retry: %w", waitErr) }
+		if wait == nil {
+			wait = waitContext
+		}
+		if waitErr := wait(ctx, delay); waitErr != nil {
+			return 0, nil, fmt.Errorf("wait before contribution search retry: %w", waitErr)
+		}
 	}
-	return 0, nil, fmt.Errorf("unable to retrieve a complete, consistent contribution result set after %d attempts. README.md was not updated. Last error: %v", maxSearchAttempts, lastError)
+	return 0, nil, fmt.Errorf(
+		"unable to retrieve a complete, consistent contribution result set after %d attempt(s). README.md was not updated. Last error: %v",
+		attempts,
+		lastError,
+	)
+}
+
+func (c *GitHubClient) searchPullRequests(ctx context.Context, query string) (int64, []SearchPullRequest, error) {
+	if !strings.Contains(query, "is:merged") {
+		return c.searchPullRequestsOnce(ctx, query)
+	}
+
+	start := time.Date(1970, time.January, 1, 0, 0, 0, 0, time.UTC)
+	end := time.Now().UTC().Truncate(time.Second)
+	return c.searchPullRequestsByMergeTimeRange(ctx, query, start, end)
+}
+
+func (c *GitHubClient) searchPullRequestsByMergeTimeRange(
+	ctx context.Context,
+	query string,
+	start time.Time,
+	end time.Time,
+) (int64, []SearchPullRequest, error) {
+	if end.Before(start) {
+		return 0, nil, fmt.Errorf("invalid merged pull request search range: %s is after %s", start, end)
+	}
+
+	rangeQuery := fmt.Sprintf(
+		"%s merged:%s..%s",
+		query,
+		start.UTC().Format(time.RFC3339),
+		end.UTC().Format(time.RFC3339),
+	)
+	count, items, err := c.searchPullRequestsOnce(ctx, rangeQuery)
+	if err == nil {
+		return count, items, nil
+	}
+
+	var limitError *searchResultLimitError
+	if !errors.As(err, &limitError) {
+		return 0, nil, err
+	}
+
+	spanSeconds := int64(end.Sub(start) / time.Second)
+	if spanSeconds <= 0 {
+		return 0, nil, &unpartitionableSearchRangeError{
+			count:     limitError.count,
+			timestamp: start,
+		}
+	}
+
+	midpoint := start.Add(time.Duration(spanSeconds/2) * time.Second)
+	rightStart := midpoint.Add(time.Second)
+
+	leftCount, leftItems, err := c.searchPullRequestsByMergeTimeRange(ctx, query, start, midpoint)
+	if err != nil {
+		return 0, nil, err
+	}
+	rightCount, rightItems, err := c.searchPullRequestsByMergeTimeRange(ctx, query, rightStart, end)
+	if err != nil {
+		return 0, nil, err
+	}
+
+	partitionedCount := leftCount + rightCount
+	if partitionedCount != limitError.count {
+		return 0, nil, fmt.Errorf(
+			"GitHub Search API result count changed from %d to %d while partitioning merged pull requests",
+			limitError.count,
+			partitionedCount,
+		)
+	}
+
+	combined := make([]SearchPullRequest, 0, len(leftItems)+len(rightItems))
+	combined = append(combined, leftItems...)
+	combined = append(combined, rightItems...)
+	unique := deduplicateSearchPullRequests(combined)
+	if int64(len(unique)) != partitionedCount {
+		return 0, nil, fmt.Errorf(
+			"GitHub Search API returned %d results across merged-time partitions but only %d unique pull requests",
+			partitionedCount,
+			len(unique),
+		)
+	}
+	return partitionedCount, unique, nil
 }
 
 func shouldRetrySearch(err error) bool {
+	var limitError *searchResultLimitError
+	if errors.As(err, &limitError) {
+		return false
+	}
+	var unpartitionableError *unpartitionableSearchRangeError
+	if errors.As(err, &unpartitionableError) {
+		return false
+	}
+
 	var apiError *APIError
 	if errors.As(err, &apiError) {
 		return apiError.StatusCode == http.StatusForbidden || apiError.StatusCode == http.StatusTooManyRequests || apiError.StatusCode >= 500
 	}
-	if strings.Contains(err.Error(), "exceeding its 1,000-result pagination limit") { return false }
 	return true
 }
 
@@ -248,7 +377,7 @@ func (c *GitHubClient) searchPullRequestsOnce(ctx context.Context, query string)
 		return 0, nil, errors.New("GitHub Search API marked the first page as incomplete")
 	}
 	if totalCount > searchResultLimit {
-		return 0, nil, fmt.Errorf("GitHub Search API returned %d results, exceeding its 1,000-result pagination limit; refusing to publish an incomplete audit", totalCount)
+		return totalCount, nil, &searchResultLimitError{count: totalCount}
 	}
 
 	pageCount := int((totalCount + searchPageSize - 1) / searchPageSize)
@@ -271,6 +400,14 @@ func (c *GitHubClient) searchPullRequestsOnce(ctx context.Context, query string)
 		results = append(results, data.Items...)
 	}
 
+	unique := deduplicateSearchPullRequests(results)
+	if int64(len(unique)) != totalCount {
+		return 0, nil, fmt.Errorf("GitHub Search API reported %d results but returned %d unique items across %d pages", totalCount, len(unique), pageCount)
+	}
+	return totalCount, unique, nil
+}
+
+func deduplicateSearchPullRequests(results []SearchPullRequest) []SearchPullRequest {
 	unique := make([]SearchPullRequest, 0, len(results))
 	seen := make(map[string]struct{}, len(results))
 	for _, item := range results {
@@ -292,10 +429,7 @@ func (c *GitHubClient) searchPullRequestsOnce(ctx context.Context, query string)
 		seen[key] = struct{}{}
 		unique = append(unique, item)
 	}
-	if int64(len(unique)) != totalCount {
-		return 0, nil, fmt.Errorf("GitHub Search API reported %d results but returned %d unique items across %d pages", totalCount, len(unique), pageCount)
-	}
-	return totalCount, unique, nil
+	return unique
 }
 
 var repositoryURLPattern = regexp.MustCompile(`/repos/([^/]+)/([^/]+)$`)

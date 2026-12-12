@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>602</strong><br/>Merged upstream PRs</td>
-    <td align="center"><strong>273</strong><br/>External repositories</td>
-    <td align="center"><strong>1136</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>606</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>276</strong><br/>External repositories</td>
+    <td align="center"><strong>1148</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 602 merged pull requests</summary>
+<summary>Browse all 606 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -251,6 +251,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Bytewave1/dkit](https://github.com/Bytewave1/dkit) | [#11](https://github.com/Bytewave1/dkit/pull/11) | test: broaden CLI edge-case coverage (#8) | Merged |
 | [Bytewave1/dkit](https://github.com/Bytewave1/dkit) | [#95](https://github.com/Bytewave1/dkit/pull/95) | docs: add GitHub issue forms and PR template | Merged |
 | [Bytewave1/dkit](https://github.com/Bytewave1/dkit) | [#96](https://github.com/Bytewave1/dkit/pull/96) | feat: add guild configuration level lookups | Merged |
+| [Cassiiopeia/projectops](https://github.com/Cassiiopeia/projectops) | [#1417](https://github.com/Cassiiopeia/projectops/pull/1417) | fix(usage-guard): resolve OMP cache and stable hook entrypoint | Merged |
 | [cellrishi-code/claude-skills-atlas](https://github.com/cellrishi-code/claude-skills-atlas) | [#198](https://github.com/cellrishi-code/claude-skills-atlas/pull/198) | docs: add guide for maintainable skill tests | Merged |
 | [cellrishi-code/claude-skills-atlas](https://github.com/cellrishi-code/claude-skills-atlas) | [#211](https://github.com/cellrishi-code/claude-skills-atlas/pull/211) | Add static smoke tests for documented examples | Merged |
 | [cellrishi-code/claude-skills-atlas](https://github.com/cellrishi-code/claude-skills-atlas) | [#212](https://github.com/cellrishi-code/claude-skills-atlas/pull/212) | docs: add resource category READMEs | Merged |
@@ -266,6 +267,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [codercops/discord-bot](https://github.com/codercops/discord-bot) | [#29](https://github.com/codercops/discord-bot/pull/29) | fix: skip unchanged starter issue feed edits | Merged |
 | [codercops/toolbelt](https://github.com/codercops/toolbelt) | [#332](https://github.com/codercops/toolbelt/pull/332) | fix(base64): report original invalid character positions | Merged |
 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | [#217](https://github.com/ColinGPT9/clips-studio/pull/217) | fix(i18n): translate UI attributes across components | Merged |
+| [connabyss/bite](https://github.com/connabyss/bite) | [#414](https://github.com/connabyss/bite/pull/414) | fix(recent): stamp perfect share cards | Merged |
 | [crbtgab/housing-records](https://github.com/crbtgab/housing-records) | [#7](https://github.com/crbtgab/housing-records/pull/7) | Fix/borough border hit testing | Merged |
 | [crbtgab/housing-records](https://github.com/crbtgab/housing-records) | [#16](https://github.com/crbtgab/housing-records/pull/16) | feat(data): automate official source refresh workflow | Merged |
 | [creatoan/scenet](https://github.com/creatoan/scenet) | [#156](https://github.com/creatoan/scenet/pull/156) | docs: explain building and checking comics in CI | Merged |
@@ -462,6 +464,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Krrishkumar125/create-bullmq-app](https://github.com/Krrishkumar125/create-bullmq-app) | [#6](https://github.com/Krrishkumar125/create-bullmq-app/pull/6) | fix(redis): rate-limit connection error logs | Merged |
 | [Krrishkumar125/zod-india](https://github.com/Krrishkumar125/zod-india) | [#5](https://github.com/Krrishkumar125/zod-india/pull/5) | feat: add Udyam registration validator | Merged |
 | [Krrishkumar125/zod-india](https://github.com/Krrishkumar125/zod-india) | [#6](https://github.com/Krrishkumar125/zod-india/pull/6) | feat: add CIN validator | Merged |
+| [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | [#2618](https://github.com/kubernetes-sigs/agent-sandbox/pull/2618) | examples: fix analytics notebook command upload status | Merged |
 | [kylemichaelreaves/budget-visualizer-app](https://github.com/kylemichaelreaves/budget-visualizer-app) | [#156](https://github.com/kylemichaelreaves/budget-visualizer-app/pull/156) | fix(a11y): wire accessible names and descriptions | Merged |
 | [laaielichter/Ai-edit-studio](https://github.com/laaielichter/Ai-edit-studio) | [#33](https://github.com/laaielichter/Ai-edit-studio/pull/33) | feat: export timeline captions as SRT and VTT | Merged |
 | [laaielichter/Ai-edit-studio](https://github.com/laaielichter/Ai-edit-studio) | [#34](https://github.com/laaielichter/Ai-edit-studio/pull/34) | docs: sync tool counts and version labels | Merged |
@@ -627,6 +630,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#7](https://github.com/skdas20/SkeoTrace/pull/7) | test: cover ledger hash chain and Merkle integrity | Merged |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#8](https://github.com/skdas20/SkeoTrace/pull/8) | Add Hindi translations to public trace page | Merged |
 | [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | [#295](https://github.com/snowops-oss/snowopslabs/pull/295) | test(store): cover cross-version schema migration | Merged |
+| [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | [#302](https://github.com/snowops-oss/snowopslabs/pull/302) | fix(cli): preflight Docker VM inotify limit | Merged |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | [#48](https://github.com/SpiliosDimakopoulos/fintwin/pull/48) | Document public export and universe functions | Merged |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | [#49](https://github.com/SpiliosDimakopoulos/fintwin/pull/49) | Fix accessible names for scenario and forecast charts | Merged |
 | [stlynnxx/EclecticElectronics](https://github.com/stlynnxx/EclecticElectronics) | [#26](https://github.com/stlynnxx/EclecticElectronics/pull/26) | Validate uploaded quote images | Merged |
@@ -722,7 +726,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## External OSS Contribution Breakdown
 
 <details>
-<summary>Browse merged PR counts across 273 external repositories</summary>
+<summary>Browse merged PR counts across 276 external repositories</summary>
 
 | Repository | Merged PRs |
 |---|---:|
@@ -844,6 +848,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [sdlc-pro/spring-lens](https://github.com/sdlc-pro/spring-lens) | 2 |
 | [seep-labs/cablegram-server](https://github.com/seep-labs/cablegram-server) | 2 |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | 2 |
+| [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | 2 |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | 2 |
 | [StudentSuite/awesome-study-resources](https://github.com/StudentSuite/awesome-study-resources) | 2 |
 | [TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar) | 2 |
@@ -883,11 +888,13 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [boromat/polanon](https://github.com/boromat/polanon) | 1 |
 | [brokspace/brok](https://github.com/brokspace/brok) | 1 |
 | [btclib-org/btclib-wallet](https://github.com/btclib-org/btclib-wallet) | 1 |
+| [Cassiiopeia/projectops](https://github.com/Cassiiopeia/projectops) | 1 |
 | [chipfighter/context-attachment-manager](https://github.com/chipfighter/context-attachment-manager) | 1 |
 | [chocolatey-community/chocolatey-packages](https://github.com/chocolatey-community/chocolatey-packages) | 1 |
 | [codercops/discord-bot](https://github.com/codercops/discord-bot) | 1 |
 | [codercops/toolbelt](https://github.com/codercops/toolbelt) | 1 |
 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 1 |
+| [connabyss/bite](https://github.com/connabyss/bite) | 1 |
 | [DeandreT/ferrule](https://github.com/DeandreT/ferrule) | 1 |
 | [dgesteves/onsystem](https://github.com/dgesteves/onsystem) | 1 |
 | [dgesteves/signoff-ui](https://github.com/dgesteves/signoff-ui) | 1 |
@@ -928,6 +935,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [jzheaux/reader](https://github.com/jzheaux/reader) | 1 |
 | [KHolodilin/spring-transactional-outbox-kafka](https://github.com/KHolodilin/spring-transactional-outbox-kafka) | 1 |
 | [Krrishkumar125/create-bullmq-app](https://github.com/Krrishkumar125/create-bullmq-app) | 1 |
+| [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | 1 |
 | [kylemichaelreaves/budget-visualizer-app](https://github.com/kylemichaelreaves/budget-visualizer-app) | 1 |
 | [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | 1 |
 | [Larson-Logan/medal-sync](https://github.com/Larson-Logan/medal-sync) | 1 |
@@ -981,7 +989,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [semlith/semlith](https://github.com/semlith/semlith) | 1 |
 | [sid-lakhani/erml](https://github.com/sid-lakhani/erml) | 1 |
 | [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) | 1 |
-| [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | 1 |
 | [stlynnxx/EclecticElectronics](https://github.com/stlynnxx/EclecticElectronics) | 1 |
 | [Tawjjeh/TalebElm](https://github.com/Tawjjeh/TalebElm) | 1 |
 | [terraplane-org/terraplane](https://github.com/terraplane-org/terraplane) | 1 |
@@ -999,7 +1006,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [WeighInNG/WeighIn](https://github.com/WeighInNG/WeighIn) | 1 |
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
-| **Total** | **602** |
+| **Total** | **606** |
 
 </details>
 
@@ -1016,7 +1023,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1136 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1148 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

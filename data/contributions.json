@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "seededFromCommit": "794e5b9bbc4f27ad04a4c3300f4984569b1852d1",
-  "authoredPullRequestHighWatermark": 1136,
+  "authoredPullRequestHighWatermark": 1148,
   "authoredPullRequestHighWatermarkSource": "Previously observed public GitHub Pull Requests search snapshot",
-  "lastObservedPublicAuthoredPullRequestCount": 1136,
+  "lastObservedPublicAuthoredPullRequestCount": 1148,
   "contributions": [
     {
       "repository": "8f4e/8f4e",
@@ -1376,6 +1376,16 @@
       "pullRequestNodeId": "PR_kwDOVSF6O88AAAABNs4umg"
     },
     {
+      "repository": "Cassiiopeia/projectops",
+      "number": 1417,
+      "description": "fix(usage-guard): resolve OMP cache and stable hook entrypoint",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1004656893",
+      "pullRequestId": "6944664718",
+      "pullRequestNodeId": "PR_kwDOO-HY_c8AAAABWDf7ww"
+    },
+    {
       "repository": "cellrishi-code/claude-skills-atlas",
       "number": 198,
       "description": "docs: add guide for maintainable skill tests",
@@ -1524,6 +1534,16 @@
       "repositoryId": "1265640651",
       "pullRequestId": "6217147175",
       "pullRequestNodeId": "PR_kwDOS3Aky88AAAABM_G9xA"
+    },
+    {
+      "repository": "connabyss/bite",
+      "number": 414,
+      "description": "fix(recent): stamp perfect share cards",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1434718296",
+      "pullRequestId": "6944688940",
+      "pullRequestNodeId": "PR_kwDOVYQQWM8AAAABWDhM-Q"
     },
     {
       "repository": "crbtgab/housing-records",
@@ -3486,6 +3506,16 @@
       "pullRequestNodeId": "PR_kwDOVSENps8AAAABL5GM0A"
     },
     {
+      "repository": "kubernetes-sigs/agent-sandbox",
+      "number": 2618,
+      "description": "examples: fix analytics notebook command upload status",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1036441713",
+      "pullRequestId": "6941440618",
+      "pullRequestNodeId": "PR_kwDOPcbYcc8AAAABWA4VNg"
+    },
+    {
       "repository": "kylemichaelreaves/budget-visualizer-app",
       "number": 156,
       "description": "fix(a11y): wire accessible names and descriptions",
@@ -5134,6 +5164,16 @@
       "repositoryId": "1343099962",
       "pullRequestId": "6846093157",
       "pullRequestNodeId": "PR_kwDOUA4UOs8AAAABUz2_xw"
+    },
+    {
+      "repository": "snowops-oss/snowopslabs",
+      "number": 302,
+      "description": "fix(cli): preflight Docker VM inotify limit",
+      "firstRecordedIn": "GitHub Search API",
+      "lastSeenInSearch": true,
+      "repositoryId": "1343099962",
+      "pullRequestId": "6913877237",
+      "pullRequestNodeId": "PR_kwDOUA4UOs8AAAABVqq6lg"
     },
     {
       "repository": "SpiliosDimakopoulos/fintwin",

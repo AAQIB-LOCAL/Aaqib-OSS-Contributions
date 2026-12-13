@@ -12,7 +12,7 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
   <tr>
     <td align="center"><strong>610</strong><br/>Merged upstream PRs</td>
     <td align="center"><strong>276</strong><br/>External repositories</td>
-    <td align="center"><strong>1151</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>1156</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -1027,7 +1027,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1151 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1156 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

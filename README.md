@@ -10,9 +10,9 @@ A portfolio of shipped open-source work by `Aaqibhafeezkhan` , focused on practi
 
 <table>
   <tr>
-    <td align="center"><strong>610</strong><br/>Merged upstream PRs</td>
+    <td align="center"><strong>614</strong><br/>Merged upstream PRs</td>
     <td align="center"><strong>276</strong><br/>External repositories</td>
-    <td align="center"><strong>1156</strong><br/>Public authored PRs (high-water mark)</td>
+    <td align="center"><strong>1166</strong><br/>Public authored PRs (high-water mark)</td>
   </tr>
 </table>
 
@@ -110,7 +110,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 ## Verified Upstream OSS Contributions
 
 <details>
-<summary>Browse all 610 merged pull requests</summary>
+<summary>Browse all 614 merged pull requests</summary>
 
 | Repository | PR | Technical contribution | Status |
 |---|---:|---|---|
@@ -445,6 +445,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#305](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/305) | feat(kernel): support musl startup system calls | Merged |
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#329](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/329) | test: cover ArrayDeque removeLast edge cases | Merged |
 | [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#335](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/335) | Support configurable ping counts | Merged |
+| [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | [#378](https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/378) | feat(shell): add touch command | Merged |
 | [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects) | [#169](https://github.com/jaikaran109/51_Web_Projects/pull/169) | Fix: add playable shapes game and correct layout | Merged |
 | [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects) | [#253](https://github.com/jaikaran109/51_Web_Projects/pull/253) | perf: optimize raster images and lazy-load page media | Merged |
 | [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects) | [#254](https://github.com/jaikaran109/51_Web_Projects/pull/254) | fix: add SEO metadata and SVG favicons to project pages | Merged |
@@ -495,6 +496,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [MAKHMUDuz/melyar](https://github.com/MAKHMUDuz/melyar) | [#52](https://github.com/MAKHMUDuz/melyar/pull/52) | perf(core): isolate CXX bridge compilation | Merged |
 | [malav2110/explain-diff-html](https://github.com/malav2110/explain-diff-html) | [#32](https://github.com/malav2110/explain-diff-html/pull/32) | fix: name verification artifacts and omit attribution claims | Merged |
 | [malav2110/explain-diff-html](https://github.com/malav2110/explain-diff-html) | [#45](https://github.com/malav2110/explain-diff-html/pull/45) | fix: detect raw end tags and comments inside code blocks | Merged |
+| [malav2110/explain-diff-html](https://github.com/malav2110/explain-diff-html) | [#54](https://github.com/malav2110/explain-diff-html/pull/54) | fix: validate code-block range labels | Merged |
 | [Manny-Minecraft/CreateMobGrinding](https://github.com/Manny-Minecraft/CreateMobGrinding) | [#13](https://github.com/Manny-Minecraft/CreateMobGrinding/pull/13) | compat: add Guard Villagers entity to tier 3 | Merged |
 | [marcovisona/arca](https://github.com/marcovisona/arca) | [#6](https://github.com/marcovisona/arca/pull/6) | test: cover Unicode ZIP filenames | Merged |
 | [marstr/baronial](https://github.com/marstr/baronial) | [#133](https://github.com/marstr/baronial/pull/133) | Check for Perl before building on Windows | Merged |
@@ -557,6 +559,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [openapi/gknowledge](https://github.com/openapi/gknowledge) | [#55](https://github.com/openapi/gknowledge/pull/55) | feat(ui): split review queue by item type | Merged |
 | [openslop/openslop](https://github.com/openslop/openslop) | [#1401](https://github.com/openslop/openslop/pull/1401) | fix: scope edit script attrs to element types | Merged |
 | [openvibely/openvibely](https://github.com/openvibely/openvibely) | [#1709](https://github.com/openvibely/openvibely/pull/1709) | Avoid copying recording events on capture timer ticks | Merged |
+| [openvibely/openvibely](https://github.com/openvibely/openvibely) | [#1830](https://github.com/openvibely/openvibely/pull/1830) | Precompute card cursor sort keys once per row | Merged |
 | [OpenWave-India/modeldiff](https://github.com/OpenWave-India/modeldiff) | [#47](https://github.com/OpenWave-India/modeldiff/pull/47) | feat(cli): add offline starter suite initializer | Merged |
 | [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | [#22](https://github.com/Orbit-xyz/orbit-docs/pull/22) | docs: add TypeScript SDK contract examples | Merged |
 | [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | [#28](https://github.com/Orbit-xyz/orbit-docs/pull/28) | docs: add contributor guidance, MIT license and edit links | Merged |
@@ -631,6 +634,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [sid-lakhani/erml](https://github.com/sid-lakhani/erml) | [#13](https://github.com/sid-lakhani/erml/pull/13) | docs: document edge cases and CPU inference benchmarks | Merged |
 | [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) | [#143](https://github.com/SikamikanikoBG/patzer/pull/143) | feat(review): choose Chess.com import history limit | Merged |
 | [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) | [#144](https://github.com/SikamikanikoBG/patzer/pull/144) | feat(review): import games from pasted or uploaded PGN | Merged |
+| [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) | [#147](https://github.com/SikamikanikoBG/patzer/pull/147) | Add Game Review list filters | Merged |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#7](https://github.com/skdas20/SkeoTrace/pull/7) | test: cover ledger hash chain and Merkle integrity | Merged |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | [#8](https://github.com/skdas20/SkeoTrace/pull/8) | Add Hindi translations to public trace page | Merged |
 | [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | [#295](https://github.com/snowops-oss/snowopslabs/pull/295) | test(store): cover cross-version schema migration | Merged |
@@ -737,8 +741,8 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [Huerte/algo-solutions](https://github.com/Huerte/algo-solutions) | 21 |
 | [afrigov/afrigov](https://github.com/afrigov/afrigov) | 12 |
 | [DhruvHarani1/lyra](https://github.com/DhruvHarani1/lyra) | 11 |
+| [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | 10 |
 | [eyadstein/leaklens](https://github.com/eyadstein/leaklens) | 9 |
-| [JackFurton/who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) | 9 |
 | [Sekelenao/Flinkboot](https://github.com/Sekelenao/Flinkboot) | 9 |
 | [yakew7/DesignHub](https://github.com/yakew7/DesignHub) | 9 |
 | [ismayilzeynal/tabulint-oss-az](https://github.com/ismayilzeynal/tabulint-oss-az) | 8 |
@@ -798,11 +802,13 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [knnmelprop/YAADO](https://github.com/knnmelprop/YAADO) | 3 |
 | [mahanmntz/pa-varaq](https://github.com/mahanmntz/pa-varaq) | 3 |
 | [MAKHMUDuz/melyar](https://github.com/MAKHMUDuz/melyar) | 3 |
+| [malav2110/explain-diff-html](https://github.com/malav2110/explain-diff-html) | 3 |
 | [nitturkaryash/open-bpo](https://github.com/nitturkaryash/open-bpo) | 3 |
 | [openapi/gknowledge](https://github.com/openapi/gknowledge) | 3 |
 | [Orbit-xyz/orbit-docs](https://github.com/Orbit-xyz/orbit-docs) | 3 |
 | [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) | 3 |
 | [rp2839/visio-mcp](https://github.com/rp2839/visio-mcp) | 3 |
+| [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) | 3 |
 | [stlynnxx/PartsandStock](https://github.com/stlynnxx/PartsandStock) | 3 |
 | [Yjnnev/Kat-Notes](https://github.com/Yjnnev/Kat-Notes) | 3 |
 | [yoavnir/specs2016](https://github.com/yoavnir/specs2016) | 3 |
@@ -836,7 +842,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [laaielichter/Stashpad](https://github.com/laaielichter/Stashpad) | 2 |
 | [lachydotmcg/capri-desktop](https://github.com/lachydotmcg/capri-desktop) | 2 |
 | [LennardGeissler/blindbucket](https://github.com/LennardGeissler/blindbucket) | 2 |
-| [malav2110/explain-diff-html](https://github.com/malav2110/explain-diff-html) | 2 |
 | [marstr/baronial](https://github.com/marstr/baronial) | 2 |
 | [McanKul/offpdf](https://github.com/McanKul/offpdf) | 2 |
 | [michaelegner/architecture-intelligence-platform](https://github.com/michaelegner/architecture-intelligence-platform) | 2 |
@@ -844,6 +849,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [nooriegarg/ContribIQ](https://github.com/nooriegarg/ContribIQ) | 2 |
 | [oasamz09-ctrl/standup-digest](https://github.com/oasamz09-ctrl/standup-digest) | 2 |
 | [olo-labs/olo](https://github.com/olo-labs/olo) | 2 |
+| [openvibely/openvibely](https://github.com/openvibely/openvibely) | 2 |
 | [oscarbol09/jvm-mcp](https://github.com/oscarbol09/jvm-mcp) | 2 |
 | [PatrickAttankurugu/AfricaPEP](https://github.com/PatrickAttankurugu/AfricaPEP) | 2 |
 | [purahan/ros2_lingua](https://github.com/purahan/ros2_lingua) | 2 |
@@ -853,7 +859,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [saksham10arora-dotcom/everything-claude-codex](https://github.com/saksham10arora-dotcom/everything-claude-codex) | 2 |
 | [sdlc-pro/spring-lens](https://github.com/sdlc-pro/spring-lens) | 2 |
 | [seep-labs/cablegram-server](https://github.com/seep-labs/cablegram-server) | 2 |
-| [SikamikanikoBG/patzer](https://github.com/SikamikanikoBG/patzer) | 2 |
 | [skdas20/SkeoTrace](https://github.com/skdas20/SkeoTrace) | 2 |
 | [snowops-oss/snowopslabs](https://github.com/snowops-oss/snowopslabs) | 2 |
 | [SpiliosDimakopoulos/fintwin](https://github.com/SpiliosDimakopoulos/fintwin) | 2 |
@@ -975,7 +980,6 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [open-telemetry/opentelemetry-kotlin](https://github.com/open-telemetry/opentelemetry-kotlin) | 1 |
 | [openapi/contributors](https://github.com/openapi/contributors) | 1 |
 | [openslop/openslop](https://github.com/openslop/openslop) | 1 |
-| [openvibely/openvibely](https://github.com/openvibely/openvibely) | 1 |
 | [OpenWave-India/modeldiff](https://github.com/OpenWave-India/modeldiff) | 1 |
 | [osrep/Runes2P.jl](https://github.com/osrep/Runes2P.jl) | 1 |
 | [perfectmodelslab/ComfyUI-PerfectLab](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) | 1 |
@@ -1010,7 +1014,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 | [WeighInNG/WeighIn](https://github.com/WeighInNG/WeighIn) | 1 |
 | [yfosp/start-here](https://github.com/yfosp/start-here) | 1 |
 | [YO-WHATS-UP2/minigit](https://github.com/YO-WHATS-UP2/minigit) | 1 |
-| **Total** | **610** |
+| **Total** | **614** |
 
 </details>
 
@@ -1027,7 +1031,7 @@ Explore the complete verified ledger below for every counted merged upstream PR.
 <details>
 <summary>Counting rules and automation details</summary>
 
-The broader audit currently discovers **1156 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
+The broader audit currently discovers **1166 authored GitHub pull requests** for `Aaqibhafeezkhan`. This is a public Search API total, not a count of merged contributions. The verified OSS ledger counts merged PRs after filtering configured non-external namespaces.
 
 - **Namespace handling:** The automation excludes configured personal, organizational, portfolio, and internal namespaces. The `Aaqib-OSS` organization is excluded because it hosts personal forks; PRs merged only into those forks are not upstream OSS contributions. Update `EXCLUDED_GITHUB_OWNERS` in the workflow when the namespace list changes.
 - **Fork handling:** A merged PR is attributed to the external upstream repository where it lands, not to the contributor's fork.

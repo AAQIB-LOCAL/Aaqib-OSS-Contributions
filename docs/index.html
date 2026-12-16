@@ -3,45 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101411">
-  <meta name="description" content="Searchable portfolio of Aaqib's verified open-source contributions.">
-  <title>Aaqib OSS | Contribution Dashboard</title>
+  <meta name="theme-color" content="#0c1110">
+  <meta name="description" content="Searchable record of Aaqib's verified open-source contributions.">
+  <title>Aaqib OSS | Contribution Console</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="site-shell">
+  <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="./" aria-label="Aaqib OSS dashboard home">
-        <span class="brand-mark" aria-hidden="true">A</span>
-        <span><strong>Aaqib OSS</strong><small>Engineering contributions</small></span>
+      <a class="brand" href="./" aria-label="Aaqib OSS contribution console home">
+        <span class="brand-symbol" aria-hidden="true">AK</span>
+        <span class="brand-copy">
+          <strong>AAQIB / OSS</strong>
+          <small>CONTRIBUTION CONSOLE</small>
+        </span>
       </a>
-      <nav class="top-links" aria-label="Main navigation">
-        <a href="https://github.com/Aaqibhafeezkhan" target="_blank" rel="noopener noreferrer">GitHub profile</a>
-        <a href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions" target="_blank" rel="noopener noreferrer">Source repository</a>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">Light mode</button>
+      <nav class="top-links" aria-label="External links">
+        <span class="nav-context">PUBLIC LEDGER</span>
+        <a href="https://github.com/Aaqibhafeezkhan" target="_blank" rel="noopener noreferrer">PROFILE ↗</a>
+        <a href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions" target="_blank" rel="noopener noreferrer">SOURCE ↗</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">Light theme</button>
       </nav>
     </header>
 
     <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> OPEN-SOURCE ENGINEERING PORTFOLIO</p>
-          <h1>Code shipped.<br><em>Impact you can inspect.</em></h1>
-          <p class="hero-description">A searchable record of merged contributions across external repositories. Explore the implementation work, inspect the upstream pull requests, and follow the engineering themes behind each change.</p>
-          <div class="hero-actions">
-            <a class="primary-link" href="#contributions">Explore contributions <span aria-hidden="true">↘</span></a>
-            <a class="secondary-link" href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions/blob/main/data/contributions.json" target="_blank" rel="noopener noreferrer">View source dataset</a>
-          </div>
+      <div class="breadcrumb" aria-label="Breadcrumb">
+        <span>WORKSPACE</span><span class="breadcrumb-separator">/</span>
+        <span>OPEN SOURCE</span><span class="breadcrumb-separator">/</span>
+        <strong>CONTRIBUTIONS</strong>
+      </div>
+
+      <section class="page-heading" aria-labelledby="page-title">
+        <div class="page-heading-copy">
+          <p class="eyebrow">ENGINEERING RECORD <span>·</span> 001</p>
+          <h1 id="page-title">Contribution ledger</h1>
+          <p class="page-description">Verified merged pull requests across external repositories. Search the record, inspect the upstream changes, and trace each entry to its source.</p>
         </div>
-        <aside class="hero-aside">
-          <div class="aside-orbit orbit-one"></div>
-          <div class="aside-orbit orbit-two"></div>
-          <div class="aside-content">
-            <span class="aside-label">CONTRIBUTION LEDGER</span>
-            <strong>Verified<br>upstream work</strong>
-            <span class="aside-caption">Every row links to its repository and merged pull request.</span>
-            <span class="aside-index">01 / OPEN SOURCE</span>
+        <aside class="page-meta" aria-label="Dataset metadata">
+          <div class="meta-row">
+            <span class="meta-label">DATASET</span>
+            <a href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions/blob/main/data/contributions.json" target="_blank" rel="noopener noreferrer">data/contributions.json ↗</a>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">RECORD TYPE</span>
+            <span>MERGED UPSTREAM PRS</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">SOURCE</span>
+            <span>COMMITTED JSON LEDGER</span>
           </div>
         </aside>
       </section>
@@ -63,50 +73,57 @@
           <span class="stat-foot">Public high-water mark</span>
         </article>
         <article class="stat-card">
-          <span class="stat-label">AVERAGE PER REPOSITORY</span>
+          <span class="stat-label">AVERAGE / REPOSITORY</span>
           <strong id="average-count">—</strong>
           <span class="stat-foot">Merged PRs per project</span>
         </article>
       </section>
 
-      <section class="insights-grid">
+      <section class="overview-grid" aria-label="Contribution overview">
         <article class="panel distribution-panel">
           <div class="panel-heading">
             <div>
-              <p class="eyebrow">WHERE THE WORK LANDED</p>
+              <p class="eyebrow">REPOSITORY BREAKDOWN</p>
               <h2>Most active repositories</h2>
             </div>
-            <span class="panel-index">01</span>
+            <span class="panel-index">TOP 07</span>
           </div>
           <div id="top-repositories" class="repository-bars" aria-live="polite">
             <p class="loading-note">Loading repository breakdown…</p>
           </div>
         </article>
-        <article class="panel principles-panel">
-          <p class="eyebrow">HOW TO READ THIS LEDGER</p>
-          <h2>Evidence over activity.</h2>
-          <p>Only merged pull requests to external upstream repositories are counted. Open PRs, fork-only commits, and issue work are not included in the merged contribution total.</p>
-          <div class="principle-rule"></div>
-          <div class="principle-meta"><span>DATA SOURCE</span><a href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions/blob/main/data/contributions.json" target="_blank" rel="noopener noreferrer">Committed JSON ledger ↗</a></div>
-          <div class="principle-meta"><span>REFRESH</span><strong>Daily audit workflow</strong></div>
+
+        <article class="panel scope-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">COUNTING RULES</p>
+              <h2>Ledger scope</h2>
+            </div>
+            <span class="panel-index">SCOPE</span>
+          </div>
+          <p>Only merged pull requests to external upstream repositories are included. Open PRs, issue work, fork-only commits, and unmerged changes are excluded from the completed contribution total.</p>
+          <dl class="scope-details">
+            <div><dt>DATA SOURCE</dt><dd>Committed JSON ledger</dd></div>
+            <div><dt>REFRESH</dt><dd>Scheduled audit workflow</dd></div>
+          </dl>
         </article>
       </section>
 
-      <section class="panel ledger-panel" id="contributions">
+      <section class="panel ledger-panel" id="contributions" aria-labelledby="ledger-title">
         <div class="panel-heading ledger-heading">
           <div>
-            <p class="eyebrow">THE COMPLETE RECORD</p>
-            <h2>Contribution ledger</h2>
-            <p class="section-subtitle">Search by repository, pull request number, or contribution description.</p>
+            <p class="eyebrow">QUERY / CONTRIBUTIONS</p>
+            <h2 id="ledger-title">Contribution records</h2>
+            <p class="section-subtitle">Filter by repository, pull request number, or contribution description.</p>
           </div>
           <span class="result-count" id="result-count">Loading…</span>
         </div>
 
-        <div class="toolbar">
+        <div class="toolbar" role="search">
           <label class="search-field">
+            <span class="field-prefix" aria-hidden="true">SEARCH</span>
             <span class="sr-only">Search contributions</span>
-            <span class="search-icon" aria-hidden="true">⌕</span>
-            <input id="search-input" type="search" placeholder="Search repository, PR, or description…" autocomplete="off">
+            <input id="search-input" type="search" placeholder="Repository, PR number, description…" autocomplete="off">
           </label>
           <label class="filter-field">
             <span class="sr-only">Filter by repository</span>
@@ -114,7 +131,7 @@
               <option value="">All repositories</option>
             </select>
           </label>
-          <label class="filter-field sort-field">
+          <label class="filter-field">
             <span class="sr-only">Sort contributions</span>
             <select id="sort-select">
               <option value="repository">Repository A–Z</option>
@@ -150,8 +167,8 @@
         </div>
 
         <div class="empty-state" id="empty-state" hidden>
-          <strong>No contributions match those filters.</strong>
-          <span>Try another repository or a shorter search phrase.</span>
+          <strong>No matching contributions.</strong>
+          <span>Adjust the search phrase or repository filter.</span>
         </div>
 
         <div class="pagination">
@@ -166,8 +183,8 @@
     </main>
 
     <footer class="footer">
-      <span>Built from a committed, auditable contribution ledger.</span>
-      <a href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+      <span>AAQIB / OSS <span class="footer-divider">·</span> DATA FROM THE COMMITTED CONTRIBUTION LEDGER</span>
+      <a href="https://github.com/AAQIB-LOCAL/Aaqib-OSS-Contributions" target="_blank" rel="noopener noreferrer">VIEW SOURCE ↗</a>
     </footer>
   </div>
 </body>
